@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김서연 님의 연애운 심층 리포트 · 사주LAB</title>
+<meta name="description" content="庚金 무쇠, 巳火 편관, 子水 상관. 사주 원국으로 읽는 연애 기질과 2026~2027 골든타임.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --ink:#1E1B18;
+    --ink-2:#3D372E;
+    --muted:#6E6555;
+    --muted-2:#8C8474;
+    --paper:#FAF7F0;
+    --paper-2:#F5F1E6;
+    --paper-3:#EFE9DA;
+    --line:#DED3BC;
+    --line-2:#EAE2CF;
+    --accent:#9D174D;
+    --accent-2:#B45309;
+    --accent-soft:#FBEEF2;
+    --accent-rgb:157,23,77;
+    --red:#991B1B;
+    --mok:#2E6B4F;
+    --hwa:#A93226;
+    --to:#A2641F;
+    --geum:#6F6A52;
+    --su:#1F3A5F;
+    --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Helvetica Neue",Arial,sans-serif;
+    --serif:"Noto Serif KR","Apple SD Gothic Neo","Nanum Myeongjo",serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;padding:0;font-family:var(--sans);color:var(--ink);
+    background:#EDE7D9;
+    background-image:
+      radial-gradient(1200px 700px at 50% -10%,#F7F3E9 0%,rgba(247,243,233,0) 60%),
+      radial-gradient(900px 600px at 100% 100%,#E7E0CE 0%,rgba(231,224,206,0) 65%);
+    line-height:1.85;letter-spacing:-.005em;word-break:keep-all;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  /* ---------- toolbar ---------- */
+  .toolbar{
+    position:sticky;top:0;z-index:30;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:9px max(14px,calc((100% - 880px)/2 + 8px));
+    background:rgba(250,247,240,.88);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line-2);
+  }
+  .tb-left{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--muted);min-width:0}
+  .tb-seal{width:21px;height:21px;flex:none}
+  .tb-left b{color:var(--ink);font-weight:700;white-space:nowrap}
+  .tb-left .tb-sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px}
+  .tb-right{display:flex;gap:6px;flex:none;align-items:center}
+  .tbtn{
+    font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;
+    border:1px solid var(--line);background:#FFFDF8;color:var(--ink-2);
+    padding:6px 10px;border-radius:8px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;
+    transition:.16s;white-space:nowrap;
+  }
+  .tbtn:hover{background:var(--paper-3);border-color:#CFC2A6}
+  .tbtn.cur{background:var(--accent);color:#FFF9F0;border-color:var(--accent)}
+  .tbtn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .tbtn.primary:hover{background:#2E2A23}
+  @media (max-width:720px){
+    .toolbar{flex-wrap:wrap;gap:6px;padding:8px max(10px,calc((100% - 880px)/2 + 6px))}
+    .tb-left{width:100%}
+    .tb-left .tb-sub{display:none}
+    .tb-right{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:5px;padding-bottom:2px}
+    .tb-right .tbtn{font-size:11px;padding:5px 8px;border-radius:7px}
+  }
+  /* ---------- sheet ---------- */
+  .sheet{
+    position:relative;width:100%;max-width:860px;margin:26px auto 0;
+    background:linear-gradient(180deg,#FFFDF8 0%,var(--paper) 42%,var(--paper) 100%);
+    border:1px solid var(--line);
+    box-shadow:0 22px 50px -34px rgba(60,48,30,.55),0 1px 0 rgba(255,255,255,.9) inset;
+    padding:54px 58px 46px;
+  }
+  .sheet::before{
+    content:"";position:absolute;inset:7px;
+    border:1px solid rgba(var(--accent-rgb),.14);
+    pointer-events:none;
+  }
+  @media (max-width:760px){
+    .sheet{width:auto;margin:12px 8px 0;padding:30px 20px 34px;box-shadow:0 12px 30px -24px rgba(60,48,30,.5)}
+    .sheet::before{inset:5px}
+  }
+  .sheet:last-of-type{margin-bottom:40px}
+  .pg{position:absolute;right:26px;bottom:16px;font-family:var(--serif);font-size:10.5px;color:#A79C86;letter-spacing:.14em}
+  @media (max-width:760px){.pg{right:18px;bottom:10px;font-size:9.5px}}
+
+  /* ---------- typography ---------- */
+  h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);margin:0;font-weight:700;letter-spacing:-.02em}
+  p{margin:0 0 14px;font-size:14.6px;line-height:1.92;color:var(--ink-2)}
+  .lead{font-size:15.6px;line-height:1.95;color:#332E26}
+  strong,b{color:var(--ink);font-weight:700}
+  .accent{color:var(--accent);font-weight:700}
+  .han{font-family:var(--serif);font-weight:600;letter-spacing:.02em}
+
+  .ch-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:6px}
+  .ch-num{font-family:var(--serif);font-size:34px;font-weight:700;color:var(--accent);line-height:1;letter-spacing:-.03em;padding-top:2px;flex:none}
+  .ch-en{font-size:10px;letter-spacing:.22em;color:var(--muted-2);text-transform:uppercase;margin-top:5px}
+  .ch-head h2{font-size:24px;line-height:1.35}
+  @media (max-width:760px){
+    .ch-num{font-size:27px}
+    .ch-head h2{font-size:20px}
+  }
+  .rule{height:0;border-top:1px solid var(--line);border-bottom:1px solid rgba(255,255,255,.7);margin:16px 0 24px}
+  .rule.thin{margin:10px 0 16px}
+  .subttl{
+    font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);
+    margin:28px 0 11px;padding-left:12px;border-left:3px solid var(--accent);line-height:1.5;
+  }
+  .subttl small{font-family:var(--sans);font-size:11px;color:var(--muted-2);letter-spacing:.1em;margin-left:8px;font-weight:600}
+
+  /* ---------- cover ---------- */
+  .cover{padding-top:44px}
+  .cover-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:40px}
+  .brandline{font-size:10.5px;letter-spacing:.26em;color:var(--muted-2);text-transform:uppercase}
+  .brandline b{display:block;font-family:var(--serif);font-size:15px;letter-spacing:.12em;color:var(--ink);margin-top:6px;font-weight:700}
+  .seal{width:74px;height:74px;flex:none;transform:rotate(-3deg)}
+  .cover h1{font-size:clamp(30px,5.4vw,44px);line-height:1.42;letter-spacing:-.03em;margin-bottom:8px}
+  .cover h1 .nm{color:var(--accent)}
+  .cover .sub{font-size:13px;color:var(--muted);letter-spacing:.02em;margin-bottom:32px}
+  .cover-meta{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:32px;
+  }
+  .cover-meta div{padding:12px 4px 12px 0;border-bottom:1px solid rgba(222,211,188,.5)}
+  .cover-meta div:nth-last-child(-n+2){border-bottom:0}
+  .cover-meta dt{font-size:10.5px;letter-spacing:.14em;color:var(--muted-2);margin-bottom:2px}
+  .cover-meta dd{margin:0;font-size:14px;font-weight:600;color:var(--ink)}
+  @media (max-width:560px){.cover-meta{grid-template-columns:1fr}.cover-meta div{border-bottom:1px solid rgba(222,211,188,.5)}.cover-meta div:last-child{border-bottom:0}}
+
+  .ozu{display:flex;align-items:center;gap:0;margin:0 0 30px;flex-wrap:wrap}
+  .ozu .oc{font-family:var(--serif);font-size:clamp(19px,4.2vw,26px);font-weight:600;padding:0 12px;position:relative}
+  .ozu .oc::after{content:"·";position:absolute;right:-4px;color:#C6BCA4}
+  .ozu .oc:last-child::after{display:none}
+  .ozu .ol{width:100%;font-size:10px;letter-spacing:.2em;color:var(--muted-2);margin-top:8px}
+
+  .quote-box{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin:0 0 28px}
+  .quote-box p{font-family:var(--serif);font-size:16.5px;line-height:1.85;color:#2A251E;margin:0}
+  .quote-box cite{display:block;font-style:normal;font-size:11px;color:var(--muted-2);letter-spacing:.1em;margin-top:8px}
+
+  .summary{background:linear-gradient(180deg,#FBF7EC,#F6F1E2);border:1px solid #E6DCC4;padding:22px 22px 8px}
+  .summary h4{font-size:12px;letter-spacing:.18em;color:var(--accent);margin-bottom:12px;font-family:var(--sans);font-weight:700}
+  .summary ol{margin:0;padding-left:0;list-style:none;counter-reset:s}
+  .summary li{position:relative;padding-left:26px;margin-bottom:12px;font-size:13.8px;line-height:1.85;color:var(--ink-2)}
+  .summary li::before{
+    counter-increment:s;content:counter(s);position:absolute;left:0;top:3px;
+    font-family:var(--serif);font-size:11px;color:var(--accent);font-weight:700;
+    border:1px solid rgba(var(--accent-rgb),.38);
+    width:17px;height:17px;border-radius:50%;display:grid;place-items:center;line-height:1;
+  }
+  .cover-foot{margin-top:30px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;font-size:11px;color:var(--muted-2);letter-spacing:.06em}
+  .cover-foot .stamp{
+    font-family:var(--serif);color:var(--red);border:1px solid rgba(153,27,27,.35);
+    padding:3px 8px;font-size:11px;letter-spacing:.1em;transform:rotate(-1.5deg);white-space:nowrap;flex:none;
+  }
+
+  /* ---------- TOC ---------- */
+  .toc{list-style:none;padding:0;margin:8px 0 0}
+  .toc li{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dotted #DCD2BB;font-size:13.8px}
+  .toc li .n{font-family:var(--serif);color:var(--accent);font-size:12px;width:22px;flex:none}
+  .toc li .t{font-weight:600;color:var(--ink)}
+  .toc li .d{flex:1;border-bottom:1px dotted #D5C9AE;margin:0 8px;transform:translateY(-4px);min-width:20px}
+  .toc li .s{font-size:11.5px;color:var(--muted-2)}
+
+  /* ---------- wonguk table ---------- */
+  .wonguk-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px}
+  table.wonguk{width:100%;border-collapse:collapse;table-layout:fixed;min-width:500px;font-size:13px}
+  table.wonguk th,table.wonguk td{border:1px solid var(--line);text-align:center;padding:8px 4px;vertical-align:middle}
+  table.wonguk thead th{background:var(--paper-2);font-family:var(--serif);font-size:13.5px;font-weight:700;color:var(--ink);padding:10px 4px}
+  table.wonguk thead th small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.14em;color:var(--muted-2);font-weight:600;margin-top:2px}
+  table.wonguk tbody th{background:#FBF8F1;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.04em;width:70px;font-family:var(--sans)}
+  table.wonguk .hz{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.25;display:block}
+  table.wonguk .hj{font-family:var(--serif);font-size:11.5px;color:var(--muted);display:block;margin-top:1px}
+  table.wonguk td.day{background:#FDF8EC;box-shadow:inset 0 0 0 2px rgba(var(--accent-rgb),.16)}
+  table.wonguk .ss{font-size:11.5px;font-weight:600;color:var(--ink-2)}
+  table.wonguk .tiny{font-size:10.5px;color:var(--muted);line-height:1.5}
+  @media (max-width:560px){
+    .wonguk-wrap{overflow-x:visible;margin:0}
+    table.wonguk{min-width:0;font-size:11px}
+    table.wonguk thead th{font-size:11px;padding:7px 2px}
+    table.wonguk thead th small{font-size:8px;letter-spacing:.08em}
+    table.wonguk tbody th{width:38px;font-size:8.6px;padding:6px 1px;letter-spacing:0}
+    table.wonguk th,table.wonguk td{padding:6px 2px}
+    table.wonguk .hz{font-size:19px}
+    table.wonguk .hj{font-size:8.4px}
+    table.wonguk .ss{font-size:9.2px;line-height:1.4}
+    table.wonguk .tiny{font-size:8pt;line-height:1.4}
+  }
+  .c-mok{color:var(--mok)}.c-hwa{color:var(--hwa)}.c-to{color:var(--to)}.c-geum{color:var(--geum)}.c-su{color:var(--su)}
+
+  .note{display:flex;gap:10px;background:#FAF6EC;border:1px solid #E7DDC6;padding:13px 15px;margin:16px 0;font-size:12.6px;line-height:1.8;color:var(--muted)}
+  .note .mk{color:var(--accent);font-family:var(--serif);flex:none;font-weight:700}
+  .note b{color:var(--ink-2)}
+
+  /* ---------- findings ---------- */
+  .rows{border-top:1px solid var(--line);margin:6px 0 0}
+  .row{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line-2);align-items:start}
+  .row dt{font-family:var(--serif);font-size:12.8px;font-weight:700;color:var(--accent);line-height:1.7}
+  .row dd{margin:0;font-size:13.4px;line-height:1.85;color:var(--ink-2)}
+  @media (max-width:560px){.row{grid-template-columns:1fr;gap:3px}}
+
+  /* ---------- chart ---------- */
+  .chart-grid{display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:center;margin:8px 0 6px}
+  @media (max-width:640px){.chart-grid{grid-template-columns:1fr;gap:16px;justify-items:center}}
+  .donut{width:190px;height:190px;max-width:100%}
+  .legend{list-style:none;padding:0;margin:0;display:grid;gap:8px;width:100%}
+  .legend li{display:grid;grid-template-columns:14px 48px 1fr 40px;align-items:center;gap:8px;font-size:12.4px}
+  .legend .sw{width:10px;height:10px;border-radius:2px}
+  .legend .nm{font-weight:700;color:var(--ink)}
+  .legend .track{height:6px;background:#EDE6D6;border-radius:9px;overflow:hidden}
+  .legend .track i{display:block;height:100%;border-radius:9px}
+  .legend .pc{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-2);font-size:12px}
+
+  .strength{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+  @media (max-width:560px){.strength{grid-template-columns:1fr}}
+  .strength > div{border:1px solid var(--line);padding:13px 15px;background:#FBF8F1}
+  .strength .k{font-size:10.5px;letter-spacing:.14em;color:var(--muted-2);margin-bottom:3px}
+  .strength .v{font-family:var(--serif);font-size:16.5px;font-weight:700;color:var(--ink)}
+  .strength .v small{font-family:var(--sans);font-size:11px;color:var(--muted);font-weight:600;margin-left:6px}
+
+  .yongsin{width:100%;border-collapse:collapse;margin:16px 0;font-size:12.8px}
+  .yongsin th,.yongsin td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+  .yongsin thead th{background:var(--paper-2);font-size:11.5px;letter-spacing:.06em;color:var(--muted)}
+  .yongsin td:first-child{font-family:var(--serif);font-weight:700;width:80px;background:#FBF8F1}
+  .yongsin .big{font-size:14.5px;font-family:var(--serif);color:var(--ink);font-weight:700}
+  .yongsin{table-layout:fixed}
+  .yongsin th,.yongsin td{word-break:break-word;overflow-wrap:anywhere}
+  @media (max-width:560px){
+    .yongsin{font-size:11.5px}
+    .yongsin th,.yongsin td{padding:7px 7px}
+    .yongsin td:first-child{width:64px}
+    .yongsin .big{font-size:12.5px}
+  }
+  table.mtab .tx{word-break:break-word;overflow-wrap:anywhere}
+
+  /* ---------- compare ---------- */
+  .vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);margin:14px 0 18px}
+  .vs > div{padding:16px 16px 4px}
+  .vs > div + div{border-left:1px solid var(--line);background:#FBF8F1}
+  .vs h5{font-family:var(--serif);font-size:12.8px;margin:0 0 7px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+  .vs p{font-size:12.8px;line-height:1.82;margin:0 0 10px;color:var(--ink-2)}
+  @media (max-width:560px){.vs{grid-template-columns:1fr}.vs > div + div{border-left:0;border-top:1px solid var(--line)}}
+
+  /* ---------- numbered points ---------- */
+  .pts{list-style:none;padding:0;margin:12px 0 0;counter-reset:p}
+  .pts li{position:relative;padding:0 0 14px 38px;font-size:13.8px;line-height:1.9;color:var(--ink-2)}
+  .pts li::before{counter-increment:p;content:counter(p,decimal-leading-zero);position:absolute;left:0;top:4px;font-family:var(--serif);font-size:12px;color:var(--accent);font-weight:700}
+  .pts li b{display:block;font-size:14.2px;margin-bottom:2px;color:var(--ink)}
+  .pts.warn li::before{color:var(--red)}
+
+  /* ---------- timeline ---------- */
+  .tl{position:relative;margin:24px 0 6px}
+  .tl::before{content:"";position:absolute;left:0;right:0;top:37px;height:1px;background:var(--line)}
+  .tl-row{display:grid;grid-template-columns:repeat(8,1fr);gap:0;position:relative}
+  @media (max-width:900px){.tl-row{grid-template-columns:repeat(4,1fr);gap:22px 0}.tl::before{display:none}}
+  .tl .ti{padding:0 5px;text-align:center;position:relative}
+  .tl .age{font-size:10.5px;color:var(--muted-2);letter-spacing:.06em;margin-bottom:5px}
+  .tl .dot{width:9px;height:9px;border-radius:50%;background:#FFFDF8;border:2px solid #C9BFA6;margin:0 auto 7px;position:relative;z-index:2}
+  .tl .ti.now .dot{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px rgba(var(--accent-rgb),.14)}
+  .tl .gz{font-family:var(--serif);font-size:14.5px;font-weight:700;line-height:1.3;letter-spacing:.02em}
+  .tl .ss{font-size:10.5px;color:var(--muted);margin-top:2px}
+  .tl .ti.now .gz{color:var(--accent)}
+  .tl .desc{font-size:10.8px;line-height:1.55;color:var(--muted);margin-top:5px;letter-spacing:-.01em}
+  @media (max-width:700px){
+    .tl::before{display:none}
+    .tl-row{grid-template-columns:repeat(2,1fr);gap:12px 0}
+    .tl .ti{text-align:left;padding-left:15px;border-left:1px solid var(--line-2)}
+    .tl .dot{margin:0 0 5px -4.5px}
+  }
+
+  /* ---------- month cards ---------- */
+  .year-label{display:flex;align-items:baseline;gap:10px;margin:22px 0 10px;font-family:var(--serif);font-size:15px;font-weight:700}
+  .year-label span{font-family:var(--sans);font-size:11px;color:var(--muted-2);letter-spacing:.1em;font-weight:600}
+  .months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  @media (max-width:720px){.months{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:460px){.months{grid-template-columns:1fr}}
+  .mc{border:1px solid var(--line);background:#FCFAF4;padding:10px 11px 10px;position:relative}
+  .mc.hot{background:#FDF6E9;border-color:#E3C9A0}
+  .mc.cool{background:#F6F7F4;border-color:#D9DDD2}
+  .mc-h{display:flex;align-items:baseline;gap:5px;margin-bottom:4px}
+  .mc-h .m{font-family:var(--serif);font-size:13.5px;font-weight:700}
+  .mc-h .g{font-family:var(--serif);font-size:10.5px;color:var(--muted-2)}
+  .mc-h .s{margin-left:auto;font-size:11.5px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+  .mc.cool .mc-h .s{color:var(--muted)}
+  .mc-b{height:3px;background:#EDE6D6;border-radius:9px;overflow:hidden;margin-bottom:6px}
+  .mc-b i{display:block;height:100%;background:linear-gradient(90deg,#D9B97E,var(--accent));border-radius:9px}
+  .mc.cool .mc-b i{background:linear-gradient(90deg,#BFC7BC,#8A9689)}
+  .mc .kw{font-size:12.2px;font-weight:700;color:var(--ink);margin-bottom:1px}
+  .mc .tx{font-size:11.4px;line-height:1.65;color:var(--muted)}
+
+  /* ---------- month table (재물) ---------- */
+  table.mtab{width:100%;border-collapse:collapse;font-size:12.1px;margin:4px 0 14px}
+  table.mtab th,table.mtab td{border-bottom:1px solid var(--line-2);padding:5px 6px;text-align:left;vertical-align:middle}
+  table.mtab thead th{background:var(--paper-2);font-size:10.5px;letter-spacing:.1em;color:var(--muted);font-weight:700;border-bottom:1px solid var(--line)}
+  table.mtab .mo{font-family:var(--serif);font-weight:700;white-space:nowrap;width:64px}
+  table.mtab .gj{font-family:var(--serif);color:var(--muted);white-space:nowrap;width:52px;font-size:11.5px}
+  table.mtab .sg{font-size:11.5px;color:var(--ink-2);white-space:nowrap;width:58px}
+  table.mtab .sc{width:76px;white-space:nowrap}
+  table.mtab .sc b{font-variant-numeric:tabular-nums;font-size:12px;margin-right:5px}
+  table.mtab .bar{display:inline-block;width:46px;height:4px;background:#EDE6D6;border-radius:9px;overflow:hidden;vertical-align:1px}
+  table.mtab .bar i{display:block;height:100%;background:var(--accent);border-radius:9px}
+  table.mtab tr.hot td{background:#FDF8EC}
+  table.mtab tr.cool td{background:#F7F8F5}
+  table.mtab .tx{font-size:11.6px;color:var(--muted);line-height:1.55}
+  @media (max-width:560px){
+    table.mtab{font-size:10.6px}
+    table.mtab th,table.mtab td{padding:4px 3px}
+    table.mtab .tx{font-size:10.2px}
+    table.mtab .mo{width:46px}
+    table.mtab .gj{width:40px;font-size:10px}
+    table.mtab .sg{width:46px;font-size:10px}
+    table.mtab .sc{width:60px}
+    table.mtab .bar{width:32px}
+  }
+
+  /* ---------- lucky ---------- */
+  .lucky{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);margin:14px 0 20px}
+  .lucky > div{padding:13px 11px;text-align:center;border-left:1px solid var(--line-2)}
+  .lucky > div:first-child{border-left:0}
+  .lucky .k{font-size:10px;letter-spacing:.12em;color:var(--muted-2);margin-bottom:4px}
+  .lucky .v{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink)}
+  .lucky .v small{display:block;font-family:var(--sans);font-size:10.5px;color:var(--muted);font-weight:500;margin-top:2px}
+  @media (max-width:560px){.lucky{grid-template-columns:repeat(2,1fr)}.lucky > div:nth-child(3){border-left:0}.lucky > div:nth-child(n+3){border-top:1px solid var(--line-2)}}
+
+  /* ---------- checklist ---------- */
+  .chk{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:0}
+  .chk li{position:relative;padding:8px 0 8px 30px;font-size:13.4px;color:var(--ink-2);border-bottom:1px dashed #E3DAC4;line-height:1.7}
+  .chk li::before{content:"";position:absolute;left:2px;top:13px;width:13px;height:13px;border:1px solid #C9BFA6;border-radius:2px;background:#FFFDF8}
+  .chk li:last-child{border-bottom:0}
+  .chk-note{font-size:12.2px;color:var(--muted);margin:10px 0 0;line-height:1.75}
+
+  /* ---------- quote/msg ---------- */
+  .msgbox{border:1px solid var(--line);background:#FCFAF4;padding:13px 15px;margin:10px 0 14px;position:relative}
+  .msgbox::before{content:"문자 예시";position:absolute;top:-9px;left:12px;background:#FCFAF4;padding:0 6px;font-size:10px;letter-spacing:.12em;color:var(--accent);font-weight:700}
+  .msgbox p{font-size:13px;line-height:1.8;margin:0;color:var(--ink)}
+  .msgbox .why{font-size:11.5px;color:var(--muted);margin-top:6px;padding-top:6px;border-top:1px dashed #E3DAC4}
+
+  /* ---------- phase ---------- */
+  .phase{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 18px}
+  @media (max-width:560px){.phase{grid-template-columns:1fr}}
+  .ph{border:1px solid var(--line);background:#FBF8F1;padding:12px 13px}
+  .ph .pt{font-size:10px;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:3px}
+  .ph .pv{font-family:var(--serif);font-size:14px;font-weight:700;margin-bottom:4px}
+  .ph p{font-size:11.8px;line-height:1.7;margin:0;color:var(--muted)}
+
+  /* ---------- closing ---------- */
+  .closing{text-align:center;padding:4px 0 0}
+  .closing .seal2{width:56px;height:56px;margin:0 auto 16px;display:block;transform:rotate(2deg)}
+  .closing p{font-family:var(--serif);font-size:15px;line-height:2;color:var(--ink-2);max-width:34em;margin:0 auto 13px}
+  .closing .to{font-size:12px;letter-spacing:.2em;color:var(--muted-2);font-family:var(--sans)}
+  .sign{margin-top:20px;font-family:var(--serif);font-size:13px;color:var(--muted);letter-spacing:.1em}
+  .disc{margin-top:26px;padding-top:15px;border-top:1px solid var(--line-2);font-size:11px;line-height:1.85;color:var(--muted-2);text-align:left}
+  .disc b{color:var(--muted)}
+
+  /* ---------- print ---------- */
+  @media print{
+    @page{size:A4;margin:11mm 12mm}
+    body{font-size:10pt}
+    p{font-size:9.9pt;line-height:1.7;margin-bottom:2.4mm}
+    .lead{font-size:10.4pt;line-height:1.75}
+    .ch-head{margin-bottom:2mm}
+    .ch-head h2{font-size:17pt}
+    .ch-num{font-size:24pt}
+    .ch-en{font-size:6.6pt;margin-top:2pt}
+    .rule{margin:3mm 0 5mm}
+    .rule.thin{margin:2mm 0 3mm}
+    .subttl{font-size:11pt;margin:4mm 0 2mm}
+    .subttl small{font-size:7.4pt}
+    .note{font-size:8.8pt;line-height:1.64;padding:2.6mm 3.2mm;margin:2.4mm 0}
+    .row{padding:1.7mm 0;grid-template-columns:24mm 1fr;gap:3mm}
+    .row dt{font-size:9.2pt}
+    .row dd{font-size:9.5pt;line-height:1.7}
+    .pts li{font-size:9.4pt;line-height:1.68;padding-bottom:2mm}
+    .pts li b{font-size:9.7pt;margin-bottom:.6mm}
+    .summary li{font-size:9.6pt;line-height:1.7;margin-bottom:2.4mm}
+    .summary{padding:4mm 5mm 1mm}
+    .quote-box p{font-size:12pt}
+    .cover h1{font-size:26pt}
+    .cover .sub{font-size:9pt;margin-bottom:6mm}
+    .cover-meta{margin-bottom:6mm}
+    .cover-meta dd{font-size:9.5pt}
+    .cover-top{margin-bottom:8mm}
+    .seal{width:17mm;height:17mm}
+    .ozu .oc{font-size:15pt;padding:0 3mm}
+    .ozu{margin-bottom:6mm}
+    .toc li{padding:2.1mm 0;font-size:9.6pt}
+    .tl .gz{font-size:10pt}
+    .tl .ss{font-size:7.4pt}
+    .tl .desc{font-size:7.6pt;line-height:1.45}
+    .tl .age{font-size:7.6pt;margin-bottom:1.4mm}
+    .mc{padding:2.1mm 2.4mm}
+    .mc .tx{font-size:8pt;line-height:1.5}
+    .mc .kw{font-size:8.6pt}
+    .mc-h .m{font-size:9.4pt}
+    .mc-h .g,.mc-h .s{font-size:8pt}
+    .year-label{font-size:10.5pt;margin:4mm 0 2mm}
+    .lucky{margin:3mm 0 3.5mm}
+    .lucky > div{padding:2.6mm 2mm}
+    .lucky .v{font-size:10.5pt}
+    .lucky .k{font-size:6.6pt}
+    .yongsin{font-size:9pt}
+    .yongsin td,.yongsin th{padding:2mm 2.6mm}
+    .strength > div{padding:3mm 3.4mm}
+    .strength .v{font-size:11pt}
+    .vs > div{padding:3.2mm 3.2mm 1mm}
+    .vs p{font-size:9.1pt;line-height:1.66;margin-bottom:2mm}
+    .vs h5{font-size:9.2pt}
+    table.wonguk{min-width:0;font-size:9pt}
+    table.wonguk .hz{font-size:16pt}
+    table.wonguk .hj{font-size:8pt}
+    table.wonguk th,table.wonguk td{padding:1.5mm 1mm}
+    table.wonguk tbody th{font-size:7.6pt}
+    table.mtab{font-size:8.6pt}
+    table.mtab th,table.mtab td{padding:1.2mm 1.6mm}
+    table.mtab thead th{font-size:7pt}
+    table.mtab .tx{font-size:7.6pt}
+    table.mtab .sc b{font-size:8pt}
+    .msgbox{padding:2.4mm 3mm;margin:2mm 0 2.6mm}
+    .msgbox p{font-size:9pt;line-height:1.6}
+    .msgbox .why{font-size:7.8pt}
+    .phase{gap:2mm}
+    .ph{padding:2.4mm 2.6mm}
+    .ph p{font-size:8pt;line-height:1.5}
+    .ph .pv{font-size:9pt}
+    .closing p{font-size:10.5pt}
+    .tl-row{grid-template-columns:repeat(8,1fr) !important;gap:0 !important}
+    .tl::before{display:block !important;top:9mm}
+    .tl .ti{text-align:center !important;padding:0 1.5mm !important;border-left:0 !important}
+    .tl .dot{margin:0 auto 2mm !important;width:2mm;height:2mm}
+    .months{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+    .vs{grid-template-columns:1fr 1fr !important}
+    .strength{grid-template-columns:1fr 1fr !important}
+    .lucky{grid-template-columns:repeat(4,1fr) !important}
+    .lucky > div{border-left:1px solid var(--line-2) !important}
+    .lucky > div:first-child{border-left:0 !important}
+    .cover-meta{grid-template-columns:1fr 1fr !important}
+    .row{grid-template-columns:24mm 1fr !important}
+    html,body{background:#fff !important}
+    body{line-height:1.7}
+    .no-print{display:none !important}
+    .sheet{max-width:none;margin:0;padding:0 0 9mm;border:0;box-shadow:none;break-after:page;page-break-after:always;background:#fff !important}
+    .sheet::before{display:none}
+    .sheet:last-of-type{break-after:auto;page-break-after:auto;margin-bottom:0}
+    .cover{padding-top:0}
+    .toolbar{display:none !important}
+    .pg{position:absolute;right:0;bottom:-2mm;margin:0;font-size:9pt}
+    p,.row dd,.pts li{orphans:3;widows:3}
+    .mc,.note,.summary,.vs,.lucky,table,.msgbox,.phase{break-inside:avoid;page-break-inside:avoid}
+    .subttl{break-after:avoid;page-break-after:avoid}
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <div class="tb-left">
+    <svg class="tb-seal" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="14" fill="#9D174D"/><rect x="11" y="11" width="78" height="78" rx="9" fill="none" stroke="#FAF7F0" stroke-width="2.5" opacity=".5"/><text x="50" y="44" text-anchor="middle" font-size="27" fill="#FAF7F0" font-family="'Noto Serif KR',serif" font-weight="700">四</text><text x="50" y="78" text-anchor="middle" font-size="27" fill="#FAF7F0" font-family="'Noto Serif KR',serif" font-weight="700">柱</text></svg>
+    <b>연애운 심층 리포트</b><span class="tb-sub">김서연 님 · 2026.12</span>
+  </div>
+  <div class="tb-right">
+    <a class="tbtn theme-link cur" href="사주유료-연애운-샘플.html">연애운</a><a class="tbtn theme-link" href="사주유료-재물운-샘플.html">재물운</a><a class="tbtn theme-link" href="사주유료-재회운-샘플.html">재회운</a>
+    <a class="tbtn theme-link" href="사주3테마-무료체험.html">무료로 보기</a>
+    <button class="tbtn primary" type="button" onclick="window.print()">PDF 저장 / 인쇄</button>
+  </div>
+</div>
+
+<section class="sheet cover">
+  <div class="cover-top">
+    <div class="brandline">
+      SAJU LAB · PREMIUM REPORT
+      <b>연애운 심층 리포트</b>
+    </div>
+    <svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><rect x="3" y="3" width="94" height="94" rx="12" fill="#9D174D"/><rect x="9.5" y="9.5" width="81" height="81" rx="7" fill="none" stroke="#FAF7F0" stroke-width="2.4" opacity=".55"/><text x="50" y="45" text-anchor="middle" font-size="27" fill="#FAF7F0" font-family="'Noto Serif KR',serif" font-weight="700">緣</text><text x="50" y="79" text-anchor="middle" font-size="27" fill="#FAF7F0" font-family="'Noto Serif KR',serif" font-weight="700">愛</text></svg>
+  </div>
+
+  <h1><span class="nm">김서연</span> 님의<br>연애운 심층 리포트</h1>
+  <p class="sub">누구에게 마음이 가고, 왜 같은 자리에서 멈추는지.</p>
+
+  <dl class="cover-meta">
+    <div><dt>생년월일</dt><dd>1994년 5월 14일 (양력)</dd></div>
+    <div><dt>태어난 시간</dt><dd>오전 10시 30분</dd></div>
+    <div><dt>성별</dt><dd>여성</dd></div>
+    <div><dt>기준</dt><dd>절기 만세력 · 동경 135도 표준시</dd></div>
+  </dl>
+
+  <div class="ozu">
+    <span class="oc">甲<span class="c-to">戌</span></span>
+    <span class="oc">己<span class="c-hwa">巳</span></span>
+    <span class="oc">庚<span class="c-su">子</span></span>
+    <span class="oc">辛<span class="c-hwa">巳</span></span>
+    <span class="ol">年柱 · 月柱 · 日柱 · 時柱</span>
+  </div>
+
+  <blockquote class="quote-box">
+    <p>“무쇠는 뜨거워야 모양이 되지만, 식지 않으면 부서진다.”</p>
+    <cite>— 이 사주의 일간 庚金과 월지 巳火가 말하는 것</cite>
+  </blockquote>
+
+  <div class="summary">
+    <h4>세 문장 요약</h4>
+    <ol>
+      <li>당신은 <b>무쇠(庚金)</b>입니다. 마음이 열리기까지 길고, 한 번 열면 뒤돌아보지 않습니다. 문제는 그 사이 상대가 이미 떠난다는 것.</li>
+      <li>끌리는 사람은 늘 <b>나를 누르는 사람(巳火 편관)</b>입니다. 편안함이 아니라 긴장에서 설렘을 느끼는 구조이고, 그래서 같은 유형이 반복됩니다.</li>
+      <li>일지 <b>子水 상관</b>이 배우자궁에 앉아 있습니다. 가까워질수록 말과 기준이 앞섭니다. 이 한 가지만 고쳐도 인연의 질이 달라집니다.</li>
+
+    </ol>
+  </div>
+
+  <div class="cover-foot">
+    <div>2026년 12월 발행 · 총 10페이지<br>사주LAB 프리미엄 리포트 · No. SY-LOVE-0514</div>
+    <div class="stamp">사주LAB 印</div>
+  </div>
+  <div class="pg">— 01 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">00</div>
+    <div><h2>이 리포트에 담은 것</h2><div class="ch-en">Contents</div></div>
+  </div>
+  <div class="rule"></div>
+  <ul class="toc">
+    <li><span class="n">01</span><span class="t">총평 — 이 사주의 연애 온도</span><span class="d"></span><span class="s">03</span></li>
+    <li><span class="n">02</span><span class="t">원국에서 읽는 배우자성</span><span class="d"></span><span class="s">04</span></li>
+    <li><span class="n">03</span><span class="t">나의 연애 기질 — 왜 같은 유형에게 끌리는가</span><span class="d"></span><span class="s">05</span></li>
+    <li><span class="n">04</span><span class="t">끌리는 이성 유형 / 피해야 할 인연</span><span class="d"></span><span class="s">06</span></li>
+    <li><span class="n">05</span><span class="t">2026년 골든타임 캘린더</span><span class="d"></span><span class="s">07</span></li>
+    <li><span class="n">06</span><span class="t">2027년 골든타임과 결혼 타이밍</span><span class="d"></span><span class="s">08</span></li>
+    <li><span class="n">07</span><span class="t">연애 개운법과 30일 실행</span><span class="d"></span><span class="s">09</span></li>
+  </ul>
+
+  <div class="note" style="margin-top:24px">
+    <span class="mk">讀</span>
+    <span>이 리포트에 나오는 <b>편관</b>은 여성 사주에서 남자·배우자를 뜻하는 기운입니다. <b>상관</b>은 재능과 말, <b>일지</b>는 배우자가 앉는 자리입니다. 세 단어만 기억하시면 끝까지 읽히도록 썼습니다.</span>
+  </div>
+  <div class="note">
+    <span class="mk">※</span>
+    <span>본 리포트는 <b>양력 1994년 5월 14일 오전 10시 30분(한국 표준시)</b>을 절기 기준 만세력으로 세운 것입니다. 절입일 경계에 태어난 경우 하루 정도 차이가 날 수 있습니다.</span>
+  </div>
+
+  <div class="pg">— 02 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">01</div>
+    <div><h2>총평 — 이 사주의 연애 온도</h2><div class="ch-en">Overview</div></div>
+  </div>
+  <div class="rule"></div>
+
+  <p class="lead">
+    이 사주를 연애의 언어로 바꾸면 이렇게 됩니다. <strong>뜨거운 방에 들어와서도 손을 녹일 줄 모르는 사람.</strong>
+  </p>
+  <p>당신의 일간은 <span class='han'>庚</span>금, 태어난 달은 <span class='han'>巳</span>화입니다. 庚金에게 巳月은 <em>장생(長生)</em> — 세상에 처음 나와 빛을 보는 자리입니다. 그래서 사람을 만나는 힘, 처음 마음을 여는 결단은 나쁘지 않습니다. 문제는 그 자리의 정체가 불이라는 것. 활활 타는 화로 앞에 놓인 무쇠는 뜨겁습니다. 당신이 사랑에 빠질 때의 온도가 그렇습니다.</p>
+  <p>그런데 그 열을 식혀 주는 것이 일지 <span class='han'>子</span>수입니다. 밤에 내리는 차가운 물 한 줄기. 그래서 이 사주의 연애에는 늘 두 가지가 번갈아 나옵니다. <strong>먼저 다가오고 싶은 마음(巳火)</strong>과 <strong>한 발짝 물러서서 확인하려는 이성(子水)</strong>. 상대는 이 간격을 종잡지 못하고, 당신은 그 오해를 풀 타이밍을 놓칩니다.</p>
+
+  <div class="wonguk-wrap">
+    <table class="wonguk">
+      <thead>
+        <tr>
+          <th style="width:70px"></th>
+          <th>시주<small>時柱</small></th>
+          <th>일주<small>日柱</small></th>
+          <th>월주<small>月柱</small></th>
+          <th>년주<small>年柱</small></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>천간</th>
+          <td><span class="hz c-geum">辛</span><span class="hj">신 · 금</span></td>
+          <td class="day"><span class="hz c-geum">庚</span><span class="hj">경 · 금</span></td>
+          <td><span class="hz c-to">己</span><span class="hj">기 · 토</span></td>
+          <td><span class="hz c-mok">甲</span><span class="hj">갑 · 목</span></td>
+        </tr>
+        <tr>
+          <th>지지</th>
+          <td><span class="hz c-hwa">巳</span><span class="hj">사 · 화</span></td>
+          <td class="day"><span class="hz c-su">子</span><span class="hj">자 · 수</span></td>
+          <td><span class="hz c-hwa">巳</span><span class="hj">사 · 화</span></td>
+          <td><span class="hz c-to">戌</span><span class="hj">술 · 토</span></td>
+        </tr>
+        <tr>
+          <th>십성</th>
+          <td><span class="ss">겁재</span><br><span class="ss">편관</span></td>
+          <td class="day"><span class="ss">일간</span><br><span class="ss">상관</span></td>
+          <td><span class="ss">정인</span><br><span class="ss">편관</span></td>
+          <td><span class="ss">편재</span><br><span class="ss">편인</span></td>
+        </tr>
+        <tr>
+          <th>12운성</th>
+          <td><span class="tiny">장생</span></td>
+          <td class="day"><span class="tiny">사(死)</span></td>
+          <td><span class="tiny">장생</span></td>
+          <td><span class="tiny">쇠(衰)</span></td>
+        </tr>
+        <tr>
+          <th>신살</th>
+          <td><span class="tiny">망신(亡神)</span></td>
+          <td class="day"><span class="tiny">—</span></td>
+          <td><span class="tiny">망신(亡神)</span></td>
+          <td><span class="tiny">화개(華蓋)<br>홍염(紅艶)</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <span class="mk">一</span>
+    <span><b>한 줄 정리</b> — 당신의 연애는 ‘온도’가 아니라 <b>‘속도’</b>의 문제입니다. 마음이 없는 게 아니라, 마음이 도착하는 시간이 남들보다 깁니다. 그 시간을 상대에게 미리 말해 주는 것만으로 이 사주의 연애는 절반이 풀립니다.</span>
+  </div>
+
+  <div class="pg">— 03 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">02</div>
+    <div><h2>원국에서 읽는 배우자성</h2><div class="ch-en">Spouse Star</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>여성 사주에서 남자와 배우자는 <b>관성(官星)</b>으로 봅니다. 이 사주에는 편관이 두 개 — 월지 <span class='han'>巳</span>와 시지 <span class='han'>巳</span> — 그리고 정관 <span class='han'>丁</span>이 년지 <span class='han'>戌</span>의 지장간에 하나 숨어 있습니다.</p>
+
+  <dl class="rows">
+    <div class="row">
+      <dt>월지 巳 · 편관</dt>
+      <dd>사회에서 만나는 남자입니다. 직장·모임·일로 엮인 인연. 결단이 빠르고 말수가 적은 쪽. <b>이 자리가 당신의 연애 기준을 세웁니다.</b> 어릴 때 본 남자의 이미지가 여기에 새겨져 있습니다.</dd>
+    </div>
+    <div class="row">
+      <dt>시지 巳 · 편관</dt>
+      <dd>시간(時)은 후반기와 가까운 자리입니다. 나이 차가 나거나, 이미 아는 사람이 뒤늦게 들어옵니다. 편관이 두 번 앉았다는 것은 <b>강한 인연이 한 번으로 끝나지 않는다</b>는 뜻입니다.</dd>
+    </div>
+    <div class="row">
+      <dt>년지 戌 · 정관 丁</dt>
+      <dd>지장간에 숨은 정관. 어릴 때의 인연, 먼 곳, 오래된 사람입니다. 정관은 ‘공식적인 남편’의 자리인데 이 사주에서는 <b>겉으로 드러나 있지 않습니다.</b></dd>
+    </div>
+  </dl>
+  <p>정관이 숨어 있다는 점이 중요합니다. 정관은 편안하고 안정된 남편의 자리입니다. 그런데 이 사주에서는 그것이 <b>지장간</b> — 흙 속에 묻힌 글자로만 존재합니다. 그래서 당신은 좋은 사람을 만나고도 스스로 확신하기까지 오래 걸립니다. <strong>결혼이 늦는 게 아니라, 확신이 늦는 것입니다.</strong></p>
+  <p>반대로 일지 <span class='han'>子</span>수는 상관입니다. 배우자궁에 상관이 앉으면 가까워질수록 <b>말과 기준</b>이 앞섭니다. 상대는 사랑받는 대신 평가받는 느낌을 받습니다. 이 사주가 이별을 반복한다면 이유는 대개 여기 있습니다 — 상대가 부족해서가 아니라, 당신의 총명함이 사랑보다 먼저 도착해서입니다.</p>
+  <p>그리고 년지 <span class='han'>戌</span>에 <b>홍염(紅艶)</b>과 <b>화개(華蓋)</b>가 함께 있습니다. 홍염은 사람을 끄는 매력, 화개는 혼자만의 세계입니다. 이 두 개가 같이 있으면 <b>인기는 많은데 마음을 열 곳이 없는</b> 상태가 오래갑니다. 당신이 ‘사람은 많은데 외롭다’고 느끼는 이유입니다.</p>
+
+  <div class="note">
+    <span class="mk">二</span>
+    <span><b>이 장의 결론</b> — 이 사주의 배우자는 ‘강한 사람’이 아니라 <b>‘당신이 힘을 뺄 수 있는 사람’</b>입니다. 관성이 강한 해(2026 丙午, 2027 丁未)에 그 사람이 들어오지만, 알아보는 기준은 05·06장에 적었습니다.</span>
+  </div>
+
+  <div class="pg">— 04 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">03</div>
+    <div><h2>나의 연애 기질</h2><div class="ch-en">Why the same type</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>같은 실수를 반복하는 데는 이유가 있습니다. 그것도 사주에 적혀 있습니다. 네 가지로 정리했습니다.</p>
+
+  <ul class="pts">
+    <li><b>시작이 느리다 — 庚金 + 己土 정인</b>
+      마음이 드는 데까지 남들보다 오래 걸립니다. 그 시간 동안 당신은 ‘생각 중’이고, 상대는 ‘포기 중’입니다. 庚金은 확신이 서기 전에는 움직이지 않고, 己土 정인은 그 확신을 또 검토합니다. 이중으로 늦습니다.</li>
+    <li><b>긴장에서 설렌다 — 巳火 편관</b>
+      편안한 사람에게는 설렘이 오지 않습니다. 나를 조금 누르고, 판이 나보다 큰 사람에게 마음이 갑니다. 문제는 그 긴장이 관계의 동력이 되어 버려서, 편해지는 순간 사랑이 식은 것처럼 느낀다는 것.</li>
+    <li><b>말이 먼저 나간다 — 子水 상관</b>
+      가까워지면 총명해집니다. 상대의 약점이 보이고, 그걸 정확하게 짚습니다. 틀린 말이 아닌데 관계가 상합니다. 상관은 ‘재능’이지만 배우자궁에 앉으면 ‘칼’이 됩니다.</li>
+    <li><b>끝을 미루고 오래 앓는다 — 庚金 의리 + 水 부족</b>
+      헤어짐을 결론내리지 못하고 오래 끕니다. 그 사이 상대는 이미 마음을 정리합니다. 당신이 결론을 내릴 때는 혼자만 남아 있는 경우가 많습니다.</li>
+  </ul>
+
+  <div class="vs">
+    <div>
+      <h5>겉으로 보이는 나</h5>
+      <p>무심하고 단단하다. 연락이 느리다. 결정이 빠르다. “쿨한 사람”이라는 말을 자주 듣는다.</p>
+      <p>상대는 이 모습만 보고 “이 사람은 나 없이도 잘 산다”고 판단한다.</p>
+    </div>
+    <div>
+      <h5>가까워진 뒤의 나</h5>
+      <p>하루 종일 그 사람 말을 되감는다. 문자 한 줄을 세 번 고쳐 쓴다. 사실 많이 좋아한다.</p>
+      <p>그런데 그 사실을 말하는 순간이 오지 않는다. 표현이 아니라 <b>시간</b>으로 보여 주려 하기 때문이다.</p>
+    </div>
+  </div>
+  <p>이 사주의 연애는 <b>표현</b>이 아니라 <b>속도 조절</b>에서 이깁니다. 마음이 없는 것처럼 보이지 않으려면, 생각하는 시간을 상대에게 말로 알려 주면 됩니다. “나 결정이 느려. 미루는 게 아니야.” 이 한 문장이 庚金의 연애에서 가장 강한 고백입니다.</p>
+
+  <div class="pg">— 05 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">04</div>
+    <div><h2>끌리는 이성 유형 / 피해야 할 인연</h2><div class="ch-en">Types</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>당신이 끌리는 사람과, 당신이 오래 갈 수 있는 사람은 다릅니다. 이 사주에서 그 차이는 <b>화(火)</b>와 <b>수(水)</b>의 차이입니다.</p>
+
+  <table class="yongsin">
+    <thead>
+      <tr><th style="width:110px">유형</th><th style="width:74px">끌림</th><th style="width:74px">지속</th><th>왜 그런가</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>편관형<br><span class="tiny">결단 · 압박</span></td>
+        <td class="big">★★★★★</td>
+        <td>★★</td>
+        <td>말수 적고 결단이 빠른 사람. 처음엔 안정감, 나중엔 통제. 巳火가 두 개라 이 유형이 두 번 온다.</td>
+      </tr>
+      <tr>
+        <td>편재형<br><span class="tiny">사업 · 확장</span></td>
+        <td class="big">★★★★</td>
+        <td>★★★</td>
+        <td>판을 키우는 사람. 자극은 크지만 당신이 늘 기다리는 쪽이 된다. 甲편재가 년간에 떠 있는 이유.</td>
+      </tr>
+      <tr>
+        <td>정인·비견형<br><span class="tiny">조용한 동료</span></td>
+        <td class="big">★★</td>
+        <td>★★★★★</td>
+        <td>처음엔 심심하다. 그런데 이 사람 앞에서 당신이 말을 아끼게 된다. 용신 水가 살아나는 자리.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>세 번째 유형이 정답입니다. 정확히는 <b>감정을 정리해 주는 사람</b> — 말을 아끼고, 자기 세계가 있고, 당신이 흥분할 때 온도를 낮춰 주는 사람. 능력보다 온도입니다. 이 사주는 <b>용신이 水</b>라서, 차분한 사람 곁에 있을 때 운이 트입니다. 반대로 늘 긴장시키는 사람 곁에 있으면 재능은 타오르지만 몸과 마음이 먼저 타 버립니다.</p>
+
+  <div class="subttl">피해야 할 인연의 신호 3가지<small>WARNING SIGNALS</small></div>
+  <ul class="pts warn">
+    <li><b>만난 지 한 달 안에 결정을 대신 내리려는 사람</b>
+      “그건 하지 마”, “그 사람 만나지 마”가 조언이 아니라 지시로 느껴진다면 이미 신호입니다. 庚金은 통제당하는 순간 굳습니다.</li>
+    <li><b>약속을 자주 바꾸면서 이유를 당신 탓으로 돌리는 사람</b>
+      상관이 강한 당신은 이때 ‘내가 예민한가’를 먼저 의심합니다. 아닙니다. 그건 상대의 방식입니다.</li>
+    <li><b>당신의 일과 사람을 하나씩 줄여 가는 사람</b>
+      처음엔 ‘너를 아끼는 마음’으로 포장됩니다. 1년 뒤 당신의 세계가 그 사람 하나로 줄어 있다면, 그건 사랑이 아니라 감금입니다.</li>
+  </ul>
+
+  <div class="note">
+    <span class="mk">三</span>
+    <span><b>기억할 것</b> — 庚金은 참다가 한 번에 끊습니다. 그 한 번이 오기 전에 정리해야 합니다. 이 사주에서 이별은 감정이 아니라 <b>결단</b>의 문제이고, 결단은 빠를수록 덜 아픕니다.</span>
+  </div>
+
+  <div class="pg">— 06 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">05</div>
+    <div><h2>2026년 골든타임 캘린더</h2><div class="ch-en">2026 Calendar</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>2026년은 <b>丙午년</b>입니다. 천간 丙은 당신에게 <b>편관</b>, 지지 午는 일지 <span class='han'>子</span>와 정면으로 <b>충(沖)</b>합니다. 충은 나쁜 일만이 아니라 <b>판이 바뀌는 일</b>입니다. 새로 시작하든, 정리하든, 올해 관계의 형태는 실제로 달라집니다.</p>
+  <p>점수는 ‘그 달에 인연이 들어오고 관계가 진전될 힘’을 100점으로 환산한 것입니다. 8월·9월·12월이 문이 열리는 달이고, 2·3·10월은 혼자 정리하는 달입니다.</p>
+<div class="months">
+<div class="mc"><div class="mc-h"><span class="m">1월</span><span class="g">己丑</span><span class="s">62</span></div><div class="mc-b"><i style="width:62%"></i></div><div class="kw">정리와 준비</div><div class="tx">인연보다 내 자리 정비. 지난 관계를 정리하기 좋은 달.</div></div>
+<div class="mc cool"><div class="mc-h"><span class="m">2월</span><span class="g">庚寅</span><span class="s">58</span></div><div class="mc-b"><i style="width:58%"></i></div><div class="kw">내 힘만 남는 달</div><div class="tx">비견 — 경쟁과 비교. 소개보다 혼자가 편하다.</div></div>
+<div class="mc cool"><div class="mc-h"><span class="m">3월</span><span class="g">辛卯</span><span class="s">55</span></div><div class="mc-b"><i style="width:55%"></i></div><div class="kw">겁재의 달</div><div class="tx">삼각관계·소문 주의. 친구의 소개는 한 번 거르세요.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">4월</span><span class="g">壬辰</span><span class="s">66</span></div><div class="mc-b"><i style="width:66%"></i></div><div class="kw">말이 부드러워진다</div><div class="tx">식신 — 표현이 자연스러워진다. 소개 자리 나가기 좋음.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">5월</span><span class="g">癸巳</span><span class="s">70</span></div><div class="mc-b"><i style="width:70%"></i></div><div class="kw">매력 최고, 말조심</div><div class="tx">상관 — 이 달의 만남은 오래 간다. 대신 첫 3일 말투 조심.</div></div>
+<div class="mc hot"><div class="mc-h"><span class="m">6월</span><span class="g">甲午</span><span class="s">74</span></div><div class="mc-b"><i style="width:74%"></i></div><div class="kw">사람과 돈이 같이</div><div class="tx">편재 — 여행·모임에서 인연. 지출도 같이 늘어난다.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">7월</span><span class="g">乙未</span><span class="s">72</span></div><div class="mc-b"><i style="width:72%"></i></div><div class="kw">익숙한 사람</div><div class="tx">정재 — 낯선 인연보다 이미 아는 사람. 안정적인 만남.</div></div>
+<div class="mc hot"><div class="mc-h"><span class="m">8월</span><span class="g">丙申</span><span class="s">82</span></div><div class="mc-b"><i style="width:82%"></i></div><div class="kw">강한 인연이 들어온다</div><div class="tx">편관 — 첫 달이 승부. 세게 나가지 말 것.</div></div>
+<div class="mc hot"><div class="mc-h"><span class="m">9월</span><span class="g">丁酉</span><span class="s">86</span></div><div class="mc-b"><i style="width:86%"></i></div><div class="kw">정관 투출 — 최고점</div><div class="tx">결혼·공식화 이야기가 나오는 달. 1년 중 가장 강하다.</div></div>
+<div class="mc cool"><div class="mc-h"><span class="m">10월</span><span class="g">戊戌</span><span class="s">60</span></div><div class="mc-b"><i style="width:60%"></i></div><div class="kw">혼자 정리하는 달</div><div class="tx">편인 — 확신을 점검. 이 달에 내린 결정은 오래 간다.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">11월</span><span class="g">己亥</span><span class="s">64</span></div><div class="mc-b"><i style="width:64%"></i></div><div class="kw">오래된 인연과 재접점</div><div class="tx">巳亥沖 — 끊어졌던 사람이 다시 나타나거나 완전히 정리된다.</div></div>
+<div class="mc hot"><div class="mc-h"><span class="m">12월</span><span class="g">庚子</span><span class="s">78</span></div><div class="mc-b"><i style="width:78%"></i></div><div class="kw">배우자궁이 살아난다</div><div class="tx">비견 — 연말 만남이 2027년으로 이어진다. 12월 초가 승부처.</div></div>
+</div>
+  <div class="note">
+    <span class="mk">四</span>
+    <span><b>2026년의 정점은 9월(丁酉)</b>입니다. 정관이 하늘에 드러나는 달이라, 관계를 ‘공식적인 것’으로 만드는 대화가 자연스럽게 나옵니다. 이 달에 그 대화를 미루면 다음 창은 2027년 7월입니다.</span>
+  </div>
+
+  <div class="pg">— 07 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">06</div>
+    <div><h2>2027년 골든타임과 결혼 타이밍</h2><div class="ch-en">2027 Calendar</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>2027년은 <b>丁未년</b>입니다. 드디어 <b>정관 丁</b>이 하늘에 드러납니다. 여성 사주에서 정관 투출은 ‘남편’이 형식으로 들어오는 해 — 결혼·약속·동거처럼 관계가 문서가 되는 일이 일어납니다.</p>
+  <p>다만 未는 년지 <span class='han'>戌</span>과 <b>형(刑)</b>, 일지 <span class='han'>子</span>와 <b>해(害)</b>를 이룹니다. 그래서 결혼 자체보다 <b>가족·집·서류</b>에서 마찰이 생깁니다. 이 마찰을 미리 예상하고 들어가면 관계는 흔들리지 않습니다.</p>
+<div class="months">
+<div class="mc cool"><div class="mc-h"><span class="m">1월</span><span class="g">辛丑</span><span class="s">60</span></div><div class="mc-b"><i style="width:60%"></i></div><div class="kw">정리와 안정</div><div class="tx">겁재 — 새 인연보다 관계의 형식을 정리. 丑土가 마음을 가라앉힌다.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">2월</span><span class="g">壬寅</span><span class="s">70</span></div><div class="mc-b"><i style="width:70%"></i></div><div class="kw">표현이 트인다</div><div class="tx">식신 — 고백·연락이 자연스러워진다. 오래 망설인 말을 꺼내기 좋다.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">3월</span><span class="g">癸卯</span><span class="s">66</span></div><div class="mc-b"><i style="width:66%"></i></div><div class="kw">말이 세진다</div><div class="tx">상관 — 매력은 최고이나 말로 상처 주기 쉬운 달. 중요한 대화는 미루세요.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">4월</span><span class="g">甲辰</span><span class="s">72</span></div><div class="mc-b"><i style="width:72%"></i></div><div class="kw">만남과 지출</div><div class="tx">편재 — 소개·모임. 돈이 나가는 자리에 사람이 있다.</div></div>
+<div class="mc hot"><div class="mc-h"><span class="m">5월</span><span class="g">乙巳</span><span class="s">76</span></div><div class="mc-b"><i style="width:76%"></i></div><div class="kw">소개가 들어온다</div><div class="tx">정재+편관 — 안정적인 사람이 주변에서 들어온다. 결혼 이야기 가능.</div></div>
+<div class="mc hot"><div class="mc-h"><span class="m">6월</span><span class="g">丙午</span><span class="s">78</span></div><div class="mc-b"><i style="width:78%"></i></div><div class="kw">강한 인연 재점화</div><div class="tx">편관 — 子午沖이 다시 온다. 뜨겁지만 흔들리는 달, 확신 없이 뛰지 말 것.</div></div>
+<div class="mc hot"><div class="mc-h"><span class="m">7월</span><span class="g">丁未</span><span class="s">88</span></div><div class="mc-b"><i style="width:88%"></i></div><div class="kw">결혼·약속의 최고점</div><div class="tx">정관 투출 — 형식이 정해지는 달. 2026~2027 통틀어 가장 강하다.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">8월</span><span class="g">戊申</span><span class="s">62</span></div><div class="mc-b"><i style="width:62%"></i></div><div class="kw">현실 점검</div><div class="tx">편인 — 감정보다 조건. 이 달에 보이는 문제가 결혼 후에도 반복된다.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">9월</span><span class="g">己酉</span><span class="s">68</span></div><div class="mc-b"><i style="width:68%"></i></div><div class="kw">안정과 신뢰</div><div class="tx">정인 — 어른의 조력, 집·서류 문제가 풀린다.</div></div>
+<div class="mc cool"><div class="mc-h"><span class="m">10월</span><span class="g">庚戌</span><span class="s">58</span></div><div class="mc-b"><i style="width:58%"></i></div><div class="kw">가족 문제</div><div class="tx">비견 + 戌未刑 — 양가 문제로 마찰. 이 달의 갈등은 감정이 아니라 조건이다.</div></div>
+<div class="mc"><div class="mc-h"><span class="m">11월</span><span class="g">辛亥</span><span class="s">64</span></div><div class="mc-b"><i style="width:64%"></i></div><div class="kw">재접점</div><div class="tx">겁재 + 巳亥沖 — 오래된 인연과 마지막 접점.</div></div>
+<div class="mc hot"><div class="mc-h"><span class="m">12월</span><span class="g">壬子</span><span class="s">74</span></div><div class="mc-b"><i style="width:74%"></i></div><div class="kw">배우자궁 회복</div><div class="tx">식신 — 子水가 살아난다. 연말에 관계가 편안해진다.</div></div>
+</div>
+  <div class="subttl">결혼 타이밍, 한 문장으로<small>THE WINDOW</small></div>
+  <p>창은 <b>2026년 9월부터 2027년 7월까지</b>입니다. 그중 <b>2027년 7월(丁未)</b>이 가장 강하고, <b>2026년 12월(庚子)</b>이 그다음입니다. 이 두 달에 관계를 정의하는 말을 하지 않으면, 다음 창은 2029년까지 오지 않습니다.</p>
+
+  <div class="pg">— 08 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">07</div>
+    <div><h2>연애 개운법과 30일 실행</h2><div class="ch-en">Remedies</div></div>
+  </div>
+  <div class="rule"></div>
+
+  <div class="lucky">
+    <div><div class="k">COLOR</div><div class="v">밤남색 · 흰색<small>검정은 피하기</small></div></div>
+    <div><div class="k">DIRECTION</div><div class="v">북 · 북서<small>첫 만남 장소</small></div></div>
+    <div><div class="k">TIME</div><div class="v">21시 이후<small>밤의 대화가 잘 붙는다</small></div></div>
+    <div><div class="k">PLACE</div><div class="v">물가 · 조용한 카페<small>번화가보다 낫다</small></div></div>
+  </div>
+  <p>이 사주의 용신은 <b>水</b>, 희신은 <b>金</b>, 기신은 <b>土</b>입니다. 그래서 개운법의 방향은 하나로 정리됩니다 — <b>차갑고 맑은 것 곁에 두기</b>. 물을 자주 마시고, 밤에 걷고, 소리가 적은 곳에서 사람을 만나세요. 반대로 흙기운이 강한 곳(넓은 실내, 답답한 방, 흙빛 인테리어)에서 오래 만나면 감정이 무뎌집니다.</p>
+  <p>말투도 개운법입니다. 상관이 강한 당신은 정확하게 말하는 능력이 있지만, 연애에서는 <b>정확함보다 온도</b>가 남습니다. 같은 내용이라도 “그건 아니지” 대신 “나는 이렇게 느꼈어”로 바꾸는 것만으로 관계의 수명이 달라집니다.</p>
+
+  <div class="subttl">30일 실행 체크리스트<small>30 DAYS</small></div>
+  <ul class="chk">
+    <li>첫 만남 뒤 24시간 안에 고마움 한 줄을 보낸다 (길게 쓰지 않는다)</li>
+    <li>답장은 3시간 안에. 바쁘면 “지금은 못 봐, 저녁에 답할게”라고 먼저 말한다</li>
+    <li>상대의 결정을 대신 내리지 않는다 — 조언은 요청받았을 때만</li>
+    <li>화가 나면 24시간 말하지 않는다. 그 뒤에 한 번만 말한다</li>
+    <li>한 달에 한 번은 혼자만의 밤을 일정처럼 확보한다 (이 사주엔 사치가 아니라 필수)</li>
+    <li>잠은 12시 전에. 물은 하루 1.5리터. 이 두 개가 연애 체력을 만든다</li>
+    <li>2026년에 한해, 소개는 이유 없이 거절하지 않는다</li>
+    <li>9월에는 관계의 정의를 말로 확인한다 (“우리 이게 뭐야”를 무서워하지 않기)</li>
+  </ul>
+
+  <div class="note">
+    <span class="mk">五</span>
+    <span><b>마지막으로</b> — 이 사주는 사랑을 ‘찾는’ 사주가 아니라 <b>‘알아보는’ 사주</b>입니다. 인연은 이미 주변에 있습니다. 2026년 9월과 2027년 7월, 그 두 달에 당신이 무엇을 말하느냐가 이후 10년의 온도를 정합니다.</span>
+  </div>
+
+  <div class="pg">— 09 —</div>
+</section>
+
+<section class="sheet">
+  <div class="closing">
+    <svg class="seal2" viewBox="0 0 100 100" aria-hidden="true"><rect x="3" y="3" width="94" height="94" rx="12" fill="none" stroke="#9D174D" stroke-width="3"/><rect x="10" y="10" width="80" height="80" rx="7" fill="none" stroke="#9D174D" stroke-width="1.4" opacity=".6"/><text x="50" y="45" text-anchor="middle" font-size="25" fill="#9D174D" font-family="'Noto Serif KR',serif" font-weight="700" opacity=".9">開</text><text x="50" y="78" text-anchor="middle" font-size="25" fill="#9D174D" font-family="'Noto Serif KR',serif" font-weight="700" opacity=".9">運</text></svg>
+    <p class="to">TO. 김서연 님</p>
+    <p>사주는 정해진 답이 아니라, 타고난 결을 읽는 지도입니다.<br>같은 여덟 글자도 어떤 선택을 하느냐에 따라 전혀 다른 길이 됩니다.</p>
+    <p>이 리포트에서 하나만 가져가신다면 —<br><strong>“힘을 빼는 순간부터 연애가 풀린다”</strong>는 문장을 가져가세요.</p>
+    <p>2026년 9월, 그 대화를 미루지 마세요.</p>
+
+    <div class="sign">사주LAB · 2026년 12월</div>
+    <div class="disc">      <b>안내</b> · 본 리포트는 입력된 생년월일시(양력 1994년 5월 14일 10시 30분, 한국 표준시)를 절기 기준 만세력으로 계산하여 작성되었습니다. 절입일·절입시 경계에 태어난 경우 하루 또는 한 시간의 차이가 발생할 수 있습니다.<br>      사주 해석은 전통 명리학의 상징 체계를 현대적으로 풀어낸 것으로, 의학적 진단·법률적 판단·투자 권유가 아닙니다. 중요한 결정은 전문가와 상의하시고, 재미와 자기이해를 위한 참고로 활용해 주세요.<br>      © 2026 SAJU LAB. 본 리포트는 구매자 본인 열람용이며 무단 배포·재판매할 수 없습니다.</div>
+  </div>
+  <div class="pg">— 10 —</div>
+</section>
+
+</body>
+</html>

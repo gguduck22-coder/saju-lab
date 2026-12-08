@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김서연 님의 재물운 심층 리포트 · 사주LAB</title>
+<meta name="description" content="편재 甲 하나, 겁재 辛 하나. 庚金 사주의 돈이 들어오는 구조와 새는 구멍, 2026~2027 월별 재물운.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --ink:#1E1B18;
+    --ink-2:#3D372E;
+    --muted:#6E6555;
+    --muted-2:#8C8474;
+    --paper:#FAF7F0;
+    --paper-2:#F5F1E6;
+    --paper-3:#EFE9DA;
+    --line:#DED3BC;
+    --line-2:#EAE2CF;
+    --accent:#92400E;
+    --accent-2:#B7791F;
+    --accent-soft:#FBF3E4;
+    --accent-rgb:146,64,14;
+    --red:#991B1B;
+    --mok:#2E6B4F;
+    --hwa:#A93226;
+    --to:#A2641F;
+    --geum:#6F6A52;
+    --su:#1F3A5F;
+    --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Helvetica Neue",Arial,sans-serif;
+    --serif:"Noto Serif KR","Apple SD Gothic Neo","Nanum Myeongjo",serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;padding:0;font-family:var(--sans);color:var(--ink);
+    background:#EDE7D9;
+    background-image:
+      radial-gradient(1200px 700px at 50% -10%,#F7F3E9 0%,rgba(247,243,233,0) 60%),
+      radial-gradient(900px 600px at 100% 100%,#E7E0CE 0%,rgba(231,224,206,0) 65%);
+    line-height:1.85;letter-spacing:-.005em;word-break:keep-all;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  /* ---------- toolbar ---------- */
+  .toolbar{
+    position:sticky;top:0;z-index:30;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:9px max(14px,calc((100% - 880px)/2 + 8px));
+    background:rgba(250,247,240,.88);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line-2);
+  }
+  .tb-left{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--muted);min-width:0}
+  .tb-seal{width:21px;height:21px;flex:none}
+  .tb-left b{color:var(--ink);font-weight:700;white-space:nowrap}
+  .tb-left .tb-sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11.5px}
+  .tb-right{display:flex;gap:6px;flex:none;align-items:center}
+  .tbtn{
+    font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;
+    border:1px solid var(--line);background:#FFFDF8;color:var(--ink-2);
+    padding:6px 10px;border-radius:8px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;
+    transition:.16s;white-space:nowrap;
+  }
+  .tbtn:hover{background:var(--paper-3);border-color:#CFC2A6}
+  .tbtn.cur{background:var(--accent);color:#FFF9F0;border-color:var(--accent)}
+  .tbtn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .tbtn.primary:hover{background:#2E2A23}
+  @media (max-width:720px){
+    .toolbar{flex-wrap:wrap;gap:6px;padding:8px max(10px,calc((100% - 880px)/2 + 6px))}
+    .tb-left{width:100%}
+    .tb-left .tb-sub{display:none}
+    .tb-right{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:5px;padding-bottom:2px}
+    .tb-right .tbtn{font-size:11px;padding:5px 8px;border-radius:7px}
+  }
+  /* ---------- sheet ---------- */
+  .sheet{
+    position:relative;width:100%;max-width:860px;margin:26px auto 0;
+    background:linear-gradient(180deg,#FFFDF8 0%,var(--paper) 42%,var(--paper) 100%);
+    border:1px solid var(--line);
+    box-shadow:0 22px 50px -34px rgba(60,48,30,.55),0 1px 0 rgba(255,255,255,.9) inset;
+    padding:54px 58px 46px;
+  }
+  .sheet::before{
+    content:"";position:absolute;inset:7px;
+    border:1px solid rgba(var(--accent-rgb),.14);
+    pointer-events:none;
+  }
+  @media (max-width:760px){
+    .sheet{width:auto;margin:12px 8px 0;padding:30px 20px 34px;box-shadow:0 12px 30px -24px rgba(60,48,30,.5)}
+    .sheet::before{inset:5px}
+  }
+  .sheet:last-of-type{margin-bottom:40px}
+  .pg{position:absolute;right:26px;bottom:16px;font-family:var(--serif);font-size:10.5px;color:#A79C86;letter-spacing:.14em}
+  @media (max-width:760px){.pg{right:18px;bottom:10px;font-size:9.5px}}
+
+  /* ---------- typography ---------- */
+  h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);margin:0;font-weight:700;letter-spacing:-.02em}
+  p{margin:0 0 14px;font-size:14.6px;line-height:1.92;color:var(--ink-2)}
+  .lead{font-size:15.6px;line-height:1.95;color:#332E26}
+  strong,b{color:var(--ink);font-weight:700}
+  .accent{color:var(--accent);font-weight:700}
+  .han{font-family:var(--serif);font-weight:600;letter-spacing:.02em}
+
+  .ch-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:6px}
+  .ch-num{font-family:var(--serif);font-size:34px;font-weight:700;color:var(--accent);line-height:1;letter-spacing:-.03em;padding-top:2px;flex:none}
+  .ch-en{font-size:10px;letter-spacing:.22em;color:var(--muted-2);text-transform:uppercase;margin-top:5px}
+  .ch-head h2{font-size:24px;line-height:1.35}
+  @media (max-width:760px){
+    .ch-num{font-size:27px}
+    .ch-head h2{font-size:20px}
+  }
+  .rule{height:0;border-top:1px solid var(--line);border-bottom:1px solid rgba(255,255,255,.7);margin:16px 0 24px}
+  .rule.thin{margin:10px 0 16px}
+  .subttl{
+    font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ink);
+    margin:28px 0 11px;padding-left:12px;border-left:3px solid var(--accent);line-height:1.5;
+  }
+  .subttl small{font-family:var(--sans);font-size:11px;color:var(--muted-2);letter-spacing:.1em;margin-left:8px;font-weight:600}
+
+  /* ---------- cover ---------- */
+  .cover{padding-top:44px}
+  .cover-top{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:40px}
+  .brandline{font-size:10.5px;letter-spacing:.26em;color:var(--muted-2);text-transform:uppercase}
+  .brandline b{display:block;font-family:var(--serif);font-size:15px;letter-spacing:.12em;color:var(--ink);margin-top:6px;font-weight:700}
+  .seal{width:74px;height:74px;flex:none;transform:rotate(-3deg)}
+  .cover h1{font-size:clamp(30px,5.4vw,44px);line-height:1.42;letter-spacing:-.03em;margin-bottom:8px}
+  .cover h1 .nm{color:var(--accent)}
+  .cover .sub{font-size:13px;color:var(--muted);letter-spacing:.02em;margin-bottom:32px}
+  .cover-meta{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:32px;
+  }
+  .cover-meta div{padding:12px 4px 12px 0;border-bottom:1px solid rgba(222,211,188,.5)}
+  .cover-meta div:nth-last-child(-n+2){border-bottom:0}
+  .cover-meta dt{font-size:10.5px;letter-spacing:.14em;color:var(--muted-2);margin-bottom:2px}
+  .cover-meta dd{margin:0;font-size:14px;font-weight:600;color:var(--ink)}
+  @media (max-width:560px){.cover-meta{grid-template-columns:1fr}.cover-meta div{border-bottom:1px solid rgba(222,211,188,.5)}.cover-meta div:last-child{border-bottom:0}}
+
+  .ozu{display:flex;align-items:center;gap:0;margin:0 0 30px;flex-wrap:wrap}
+  .ozu .oc{font-family:var(--serif);font-size:clamp(19px,4.2vw,26px);font-weight:600;padding:0 12px;position:relative}
+  .ozu .oc::after{content:"·";position:absolute;right:-4px;color:#C6BCA4}
+  .ozu .oc:last-child::after{display:none}
+  .ozu .ol{width:100%;font-size:10px;letter-spacing:.2em;color:var(--muted-2);margin-top:8px}
+
+  .quote-box{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin:0 0 28px}
+  .quote-box p{font-family:var(--serif);font-size:16.5px;line-height:1.85;color:#2A251E;margin:0}
+  .quote-box cite{display:block;font-style:normal;font-size:11px;color:var(--muted-2);letter-spacing:.1em;margin-top:8px}
+
+  .summary{background:linear-gradient(180deg,#FBF7EC,#F6F1E2);border:1px solid #E6DCC4;padding:22px 22px 8px}
+  .summary h4{font-size:12px;letter-spacing:.18em;color:var(--accent);margin-bottom:12px;font-family:var(--sans);font-weight:700}
+  .summary ol{margin:0;padding-left:0;list-style:none;counter-reset:s}
+  .summary li{position:relative;padding-left:26px;margin-bottom:12px;font-size:13.8px;line-height:1.85;color:var(--ink-2)}
+  .summary li::before{
+    counter-increment:s;content:counter(s);position:absolute;left:0;top:3px;
+    font-family:var(--serif);font-size:11px;color:var(--accent);font-weight:700;
+    border:1px solid rgba(var(--accent-rgb),.38);
+    width:17px;height:17px;border-radius:50%;display:grid;place-items:center;line-height:1;
+  }
+  .cover-foot{margin-top:30px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;font-size:11px;color:var(--muted-2);letter-spacing:.06em}
+  .cover-foot .stamp{
+    font-family:var(--serif);color:var(--red);border:1px solid rgba(153,27,27,.35);
+    padding:3px 8px;font-size:11px;letter-spacing:.1em;transform:rotate(-1.5deg);white-space:nowrap;flex:none;
+  }
+
+  /* ---------- TOC ---------- */
+  .toc{list-style:none;padding:0;margin:8px 0 0}
+  .toc li{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dotted #DCD2BB;font-size:13.8px}
+  .toc li .n{font-family:var(--serif);color:var(--accent);font-size:12px;width:22px;flex:none}
+  .toc li .t{font-weight:600;color:var(--ink)}
+  .toc li .d{flex:1;border-bottom:1px dotted #D5C9AE;margin:0 8px;transform:translateY(-4px);min-width:20px}
+  .toc li .s{font-size:11.5px;color:var(--muted-2)}
+
+  /* ---------- wonguk table ---------- */
+  .wonguk-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px}
+  table.wonguk{width:100%;border-collapse:collapse;table-layout:fixed;min-width:500px;font-size:13px}
+  table.wonguk th,table.wonguk td{border:1px solid var(--line);text-align:center;padding:8px 4px;vertical-align:middle}
+  table.wonguk thead th{background:var(--paper-2);font-family:var(--serif);font-size:13.5px;font-weight:700;color:var(--ink);padding:10px 4px}
+  table.wonguk thead th small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.14em;color:var(--muted-2);font-weight:600;margin-top:2px}
+  table.wonguk tbody th{background:#FBF8F1;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.04em;width:70px;font-family:var(--sans)}
+  table.wonguk .hz{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.25;display:block}
+  table.wonguk .hj{font-family:var(--serif);font-size:11.5px;color:var(--muted);display:block;margin-top:1px}
+  table.wonguk td.day{background:#FDF8EC;box-shadow:inset 0 0 0 2px rgba(var(--accent-rgb),.16)}
+  table.wonguk .ss{font-size:11.5px;font-weight:600;color:var(--ink-2)}
+  table.wonguk .tiny{font-size:10.5px;color:var(--muted);line-height:1.5}
+  @media (max-width:560px){
+    .wonguk-wrap{overflow-x:visible;margin:0}
+    table.wonguk{min-width:0;font-size:11px}
+    table.wonguk thead th{font-size:11px;padding:7px 2px}
+    table.wonguk thead th small{font-size:8px;letter-spacing:.08em}
+    table.wonguk tbody th{width:38px;font-size:8.6px;padding:6px 1px;letter-spacing:0}
+    table.wonguk th,table.wonguk td{padding:6px 2px}
+    table.wonguk .hz{font-size:19px}
+    table.wonguk .hj{font-size:8.4px}
+    table.wonguk .ss{font-size:9.2px;line-height:1.4}
+    table.wonguk .tiny{font-size:8pt;line-height:1.4}
+  }
+  .c-mok{color:var(--mok)}.c-hwa{color:var(--hwa)}.c-to{color:var(--to)}.c-geum{color:var(--geum)}.c-su{color:var(--su)}
+
+  .note{display:flex;gap:10px;background:#FAF6EC;border:1px solid #E7DDC6;padding:13px 15px;margin:16px 0;font-size:12.6px;line-height:1.8;color:var(--muted)}
+  .note .mk{color:var(--accent);font-family:var(--serif);flex:none;font-weight:700}
+  .note b{color:var(--ink-2)}
+
+  /* ---------- findings ---------- */
+  .rows{border-top:1px solid var(--line);margin:6px 0 0}
+  .row{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line-2);align-items:start}
+  .row dt{font-family:var(--serif);font-size:12.8px;font-weight:700;color:var(--accent);line-height:1.7}
+  .row dd{margin:0;font-size:13.4px;line-height:1.85;color:var(--ink-2)}
+  @media (max-width:560px){.row{grid-template-columns:1fr;gap:3px}}
+
+  /* ---------- chart ---------- */
+  .chart-grid{display:grid;grid-template-columns:190px 1fr;gap:24px;align-items:center;margin:8px 0 6px}
+  @media (max-width:640px){.chart-grid{grid-template-columns:1fr;gap:16px;justify-items:center}}
+  .donut{width:190px;height:190px;max-width:100%}
+  .legend{list-style:none;padding:0;margin:0;display:grid;gap:8px;width:100%}
+  .legend li{display:grid;grid-template-columns:14px 48px 1fr 40px;align-items:center;gap:8px;font-size:12.4px}
+  .legend .sw{width:10px;height:10px;border-radius:2px}
+  .legend .nm{font-weight:700;color:var(--ink)}
+  .legend .track{height:6px;background:#EDE6D6;border-radius:9px;overflow:hidden}
+  .legend .track i{display:block;height:100%;border-radius:9px}
+  .legend .pc{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-2);font-size:12px}
+
+  .strength{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+  @media (max-width:560px){.strength{grid-template-columns:1fr}}
+  .strength > div{border:1px solid var(--line);padding:13px 15px;background:#FBF8F1}
+  .strength .k{font-size:10.5px;letter-spacing:.14em;color:var(--muted-2);margin-bottom:3px}
+  .strength .v{font-family:var(--serif);font-size:16.5px;font-weight:700;color:var(--ink)}
+  .strength .v small{font-family:var(--sans);font-size:11px;color:var(--muted);font-weight:600;margin-left:6px}
+
+  .yongsin{width:100%;border-collapse:collapse;margin:16px 0;font-size:12.8px}
+  .yongsin th,.yongsin td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+  .yongsin thead th{background:var(--paper-2);font-size:11.5px;letter-spacing:.06em;color:var(--muted)}
+  .yongsin td:first-child{font-family:var(--serif);font-weight:700;width:80px;background:#FBF8F1}
+  .yongsin .big{font-size:14.5px;font-family:var(--serif);color:var(--ink);font-weight:700}
+  .yongsin{table-layout:fixed}
+  .yongsin th,.yongsin td{word-break:break-word;overflow-wrap:anywhere}
+  @media (max-width:560px){
+    .yongsin{font-size:11.5px}
+    .yongsin th,.yongsin td{padding:7px 7px}
+    .yongsin td:first-child{width:64px}
+    .yongsin .big{font-size:12.5px}
+  }
+  table.mtab .tx{word-break:break-word;overflow-wrap:anywhere}
+
+  /* ---------- compare ---------- */
+  .vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);margin:14px 0 18px}
+  .vs > div{padding:16px 16px 4px}
+  .vs > div + div{border-left:1px solid var(--line);background:#FBF8F1}
+  .vs h5{font-family:var(--serif);font-size:12.8px;margin:0 0 7px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+  .vs p{font-size:12.8px;line-height:1.82;margin:0 0 10px;color:var(--ink-2)}
+  @media (max-width:560px){.vs{grid-template-columns:1fr}.vs > div + div{border-left:0;border-top:1px solid var(--line)}}
+
+  /* ---------- numbered points ---------- */
+  .pts{list-style:none;padding:0;margin:12px 0 0;counter-reset:p}
+  .pts li{position:relative;padding:0 0 14px 38px;font-size:13.8px;line-height:1.9;color:var(--ink-2)}
+  .pts li::before{counter-increment:p;content:counter(p,decimal-leading-zero);position:absolute;left:0;top:4px;font-family:var(--serif);font-size:12px;color:var(--accent);font-weight:700}
+  .pts li b{display:block;font-size:14.2px;margin-bottom:2px;color:var(--ink)}
+  .pts.warn li::before{color:var(--red)}
+
+  /* ---------- timeline ---------- */
+  .tl{position:relative;margin:24px 0 6px}
+  .tl::before{content:"";position:absolute;left:0;right:0;top:37px;height:1px;background:var(--line)}
+  .tl-row{display:grid;grid-template-columns:repeat(8,1fr);gap:0;position:relative}
+  @media (max-width:900px){.tl-row{grid-template-columns:repeat(4,1fr);gap:22px 0}.tl::before{display:none}}
+  .tl .ti{padding:0 5px;text-align:center;position:relative}
+  .tl .age{font-size:10.5px;color:var(--muted-2);letter-spacing:.06em;margin-bottom:5px}
+  .tl .dot{width:9px;height:9px;border-radius:50%;background:#FFFDF8;border:2px solid #C9BFA6;margin:0 auto 7px;position:relative;z-index:2}
+  .tl .ti.now .dot{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px rgba(var(--accent-rgb),.14)}
+  .tl .gz{font-family:var(--serif);font-size:14.5px;font-weight:700;line-height:1.3;letter-spacing:.02em}
+  .tl .ss{font-size:10.5px;color:var(--muted);margin-top:2px}
+  .tl .ti.now .gz{color:var(--accent)}
+  .tl .desc{font-size:10.8px;line-height:1.55;color:var(--muted);margin-top:5px;letter-spacing:-.01em}
+  @media (max-width:700px){
+    .tl::before{display:none}
+    .tl-row{grid-template-columns:repeat(2,1fr);gap:12px 0}
+    .tl .ti{text-align:left;padding-left:15px;border-left:1px solid var(--line-2)}
+    .tl .dot{margin:0 0 5px -4.5px}
+  }
+
+  /* ---------- month cards ---------- */
+  .year-label{display:flex;align-items:baseline;gap:10px;margin:22px 0 10px;font-family:var(--serif);font-size:15px;font-weight:700}
+  .year-label span{font-family:var(--sans);font-size:11px;color:var(--muted-2);letter-spacing:.1em;font-weight:600}
+  .months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  @media (max-width:720px){.months{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:460px){.months{grid-template-columns:1fr}}
+  .mc{border:1px solid var(--line);background:#FCFAF4;padding:10px 11px 10px;position:relative}
+  .mc.hot{background:#FDF6E9;border-color:#E3C9A0}
+  .mc.cool{background:#F6F7F4;border-color:#D9DDD2}
+  .mc-h{display:flex;align-items:baseline;gap:5px;margin-bottom:4px}
+  .mc-h .m{font-family:var(--serif);font-size:13.5px;font-weight:700}
+  .mc-h .g{font-family:var(--serif);font-size:10.5px;color:var(--muted-2)}
+  .mc-h .s{margin-left:auto;font-size:11.5px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+  .mc.cool .mc-h .s{color:var(--muted)}
+  .mc-b{height:3px;background:#EDE6D6;border-radius:9px;overflow:hidden;margin-bottom:6px}
+  .mc-b i{display:block;height:100%;background:linear-gradient(90deg,#D9B97E,var(--accent));border-radius:9px}
+  .mc.cool .mc-b i{background:linear-gradient(90deg,#BFC7BC,#8A9689)}
+  .mc .kw{font-size:12.2px;font-weight:700;color:var(--ink);margin-bottom:1px}
+  .mc .tx{font-size:11.4px;line-height:1.65;color:var(--muted)}
+
+  /* ---------- month table (재물) ---------- */
+  table.mtab{width:100%;border-collapse:collapse;font-size:12.1px;margin:4px 0 14px}
+  table.mtab th,table.mtab td{border-bottom:1px solid var(--line-2);padding:5px 6px;text-align:left;vertical-align:middle}
+  table.mtab thead th{background:var(--paper-2);font-size:10.5px;letter-spacing:.1em;color:var(--muted);font-weight:700;border-bottom:1px solid var(--line)}
+  table.mtab .mo{font-family:var(--serif);font-weight:700;white-space:nowrap;width:64px}
+  table.mtab .gj{font-family:var(--serif);color:var(--muted);white-space:nowrap;width:52px;font-size:11.5px}
+  table.mtab .sg{font-size:11.5px;color:var(--ink-2);white-space:nowrap;width:58px}
+  table.mtab .sc{width:76px;white-space:nowrap}
+  table.mtab .sc b{font-variant-numeric:tabular-nums;font-size:12px;margin-right:5px}
+  table.mtab .bar{display:inline-block;width:46px;height:4px;background:#EDE6D6;border-radius:9px;overflow:hidden;vertical-align:1px}
+  table.mtab .bar i{display:block;height:100%;background:var(--accent);border-radius:9px}
+  table.mtab tr.hot td{background:#FDF8EC}
+  table.mtab tr.cool td{background:#F7F8F5}
+  table.mtab .tx{font-size:11.6px;color:var(--muted);line-height:1.55}
+  @media (max-width:560px){
+    table.mtab{font-size:10.6px}
+    table.mtab th,table.mtab td{padding:4px 3px}
+    table.mtab .tx{font-size:10.2px}
+    table.mtab .mo{width:46px}
+    table.mtab .gj{width:40px;font-size:10px}
+    table.mtab .sg{width:46px;font-size:10px}
+    table.mtab .sc{width:60px}
+    table.mtab .bar{width:32px}
+  }
+
+  /* ---------- lucky ---------- */
+  .lucky{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);margin:14px 0 20px}
+  .lucky > div{padding:13px 11px;text-align:center;border-left:1px solid var(--line-2)}
+  .lucky > div:first-child{border-left:0}
+  .lucky .k{font-size:10px;letter-spacing:.12em;color:var(--muted-2);margin-bottom:4px}
+  .lucky .v{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink)}
+  .lucky .v small{display:block;font-family:var(--sans);font-size:10.5px;color:var(--muted);font-weight:500;margin-top:2px}
+  @media (max-width:560px){.lucky{grid-template-columns:repeat(2,1fr)}.lucky > div:nth-child(3){border-left:0}.lucky > div:nth-child(n+3){border-top:1px solid var(--line-2)}}
+
+  /* ---------- checklist ---------- */
+  .chk{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:0}
+  .chk li{position:relative;padding:8px 0 8px 30px;font-size:13.4px;color:var(--ink-2);border-bottom:1px dashed #E3DAC4;line-height:1.7}
+  .chk li::before{content:"";position:absolute;left:2px;top:13px;width:13px;height:13px;border:1px solid #C9BFA6;border-radius:2px;background:#FFFDF8}
+  .chk li:last-child{border-bottom:0}
+  .chk-note{font-size:12.2px;color:var(--muted);margin:10px 0 0;line-height:1.75}
+
+  /* ---------- quote/msg ---------- */
+  .msgbox{border:1px solid var(--line);background:#FCFAF4;padding:13px 15px;margin:10px 0 14px;position:relative}
+  .msgbox::before{content:"문자 예시";position:absolute;top:-9px;left:12px;background:#FCFAF4;padding:0 6px;font-size:10px;letter-spacing:.12em;color:var(--accent);font-weight:700}
+  .msgbox p{font-size:13px;line-height:1.8;margin:0;color:var(--ink)}
+  .msgbox .why{font-size:11.5px;color:var(--muted);margin-top:6px;padding-top:6px;border-top:1px dashed #E3DAC4}
+
+  /* ---------- phase ---------- */
+  .phase{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 18px}
+  @media (max-width:560px){.phase{grid-template-columns:1fr}}
+  .ph{border:1px solid var(--line);background:#FBF8F1;padding:12px 13px}
+  .ph .pt{font-size:10px;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:3px}
+  .ph .pv{font-family:var(--serif);font-size:14px;font-weight:700;margin-bottom:4px}
+  .ph p{font-size:11.8px;line-height:1.7;margin:0;color:var(--muted)}
+
+  /* ---------- closing ---------- */
+  .closing{text-align:center;padding:4px 0 0}
+  .closing .seal2{width:56px;height:56px;margin:0 auto 16px;display:block;transform:rotate(2deg)}
+  .closing p{font-family:var(--serif);font-size:15px;line-height:2;color:var(--ink-2);max-width:34em;margin:0 auto 13px}
+  .closing .to{font-size:12px;letter-spacing:.2em;color:var(--muted-2);font-family:var(--sans)}
+  .sign{margin-top:20px;font-family:var(--serif);font-size:13px;color:var(--muted);letter-spacing:.1em}
+  .disc{margin-top:26px;padding-top:15px;border-top:1px solid var(--line-2);font-size:11px;line-height:1.85;color:var(--muted-2);text-align:left}
+  .disc b{color:var(--muted)}
+
+  /* ---------- print ---------- */
+  @media print{
+    @page{size:A4;margin:11mm 12mm}
+    body{font-size:10pt}
+    p{font-size:9.9pt;line-height:1.7;margin-bottom:2.4mm}
+    .lead{font-size:10.4pt;line-height:1.75}
+    .ch-head{margin-bottom:2mm}
+    .ch-head h2{font-size:17pt}
+    .ch-num{font-size:24pt}
+    .ch-en{font-size:6.6pt;margin-top:2pt}
+    .rule{margin:3mm 0 5mm}
+    .rule.thin{margin:2mm 0 3mm}
+    .subttl{font-size:11pt;margin:4mm 0 2mm}
+    .subttl small{font-size:7.4pt}
+    .note{font-size:8.8pt;line-height:1.64;padding:2.6mm 3.2mm;margin:2.4mm 0}
+    .row{padding:1.7mm 0;grid-template-columns:24mm 1fr;gap:3mm}
+    .row dt{font-size:9.2pt}
+    .row dd{font-size:9.5pt;line-height:1.7}
+    .pts li{font-size:9.4pt;line-height:1.68;padding-bottom:2mm}
+    .pts li b{font-size:9.7pt;margin-bottom:.6mm}
+    .summary li{font-size:9.6pt;line-height:1.7;margin-bottom:2.4mm}
+    .summary{padding:4mm 5mm 1mm}
+    .quote-box p{font-size:12pt}
+    .cover h1{font-size:26pt}
+    .cover .sub{font-size:9pt;margin-bottom:6mm}
+    .cover-meta{margin-bottom:6mm}
+    .cover-meta dd{font-size:9.5pt}
+    .cover-top{margin-bottom:8mm}
+    .seal{width:17mm;height:17mm}
+    .ozu .oc{font-size:15pt;padding:0 3mm}
+    .ozu{margin-bottom:6mm}
+    .toc li{padding:2.1mm 0;font-size:9.6pt}
+    .tl .gz{font-size:10pt}
+    .tl .ss{font-size:7.4pt}
+    .tl .desc{font-size:7.6pt;line-height:1.45}
+    .tl .age{font-size:7.6pt;margin-bottom:1.4mm}
+    .mc{padding:2.1mm 2.4mm}
+    .mc .tx{font-size:8pt;line-height:1.5}
+    .mc .kw{font-size:8.6pt}
+    .mc-h .m{font-size:9.4pt}
+    .mc-h .g,.mc-h .s{font-size:8pt}
+    .year-label{font-size:10.5pt;margin:4mm 0 2mm}
+    .lucky{margin:3mm 0 3.5mm}
+    .lucky > div{padding:2.6mm 2mm}
+    .lucky .v{font-size:10.5pt}
+    .lucky .k{font-size:6.6pt}
+    .yongsin{font-size:9pt}
+    .yongsin td,.yongsin th{padding:2mm 2.6mm}
+    .strength > div{padding:3mm 3.4mm}
+    .strength .v{font-size:11pt}
+    .vs > div{padding:3.2mm 3.2mm 1mm}
+    .vs p{font-size:9.1pt;line-height:1.66;margin-bottom:2mm}
+    .vs h5{font-size:9.2pt}
+    table.wonguk{min-width:0;font-size:9pt}
+    table.wonguk .hz{font-size:16pt}
+    table.wonguk .hj{font-size:8pt}
+    table.wonguk th,table.wonguk td{padding:1.5mm 1mm}
+    table.wonguk tbody th{font-size:7.6pt}
+    table.mtab{font-size:8.6pt}
+    table.mtab th,table.mtab td{padding:1.2mm 1.6mm}
+    table.mtab thead th{font-size:7pt}
+    table.mtab .tx{font-size:7.6pt}
+    table.mtab .sc b{font-size:8pt}
+    .msgbox{padding:2.4mm 3mm;margin:2mm 0 2.6mm}
+    .msgbox p{font-size:9pt;line-height:1.6}
+    .msgbox .why{font-size:7.8pt}
+    .phase{gap:2mm}
+    .ph{padding:2.4mm 2.6mm}
+    .ph p{font-size:8pt;line-height:1.5}
+    .ph .pv{font-size:9pt}
+    .closing p{font-size:10.5pt}
+    .tl-row{grid-template-columns:repeat(8,1fr) !important;gap:0 !important}
+    .tl::before{display:block !important;top:9mm}
+    .tl .ti{text-align:center !important;padding:0 1.5mm !important;border-left:0 !important}
+    .tl .dot{margin:0 auto 2mm !important;width:2mm;height:2mm}
+    .months{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+    .vs{grid-template-columns:1fr 1fr !important}
+    .strength{grid-template-columns:1fr 1fr !important}
+    .lucky{grid-template-columns:repeat(4,1fr) !important}
+    .lucky > div{border-left:1px solid var(--line-2) !important}
+    .lucky > div:first-child{border-left:0 !important}
+    .cover-meta{grid-template-columns:1fr 1fr !important}
+    .row{grid-template-columns:24mm 1fr !important}
+    html,body{background:#fff !important}
+    body{line-height:1.7}
+    .no-print{display:none !important}
+    .sheet{max-width:none;margin:0;padding:0 0 9mm;border:0;box-shadow:none;break-after:page;page-break-after:always;background:#fff !important}
+    .sheet::before{display:none}
+    .sheet:last-of-type{break-after:auto;page-break-after:auto;margin-bottom:0}
+    .cover{padding-top:0}
+    .toolbar{display:none !important}
+    .pg{position:absolute;right:0;bottom:-2mm;margin:0;font-size:9pt}
+    p,.row dd,.pts li{orphans:3;widows:3}
+    .mc,.note,.summary,.vs,.lucky,table,.msgbox,.phase{break-inside:avoid;page-break-inside:avoid}
+    .subttl{break-after:avoid;page-break-after:avoid}
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <div class="tb-left">
+    <svg class="tb-seal" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="14" fill="#92400E"/><rect x="11" y="11" width="78" height="78" rx="9" fill="none" stroke="#FAF7F0" stroke-width="2.5" opacity=".5"/><text x="50" y="44" text-anchor="middle" font-size="27" fill="#FAF7F0" font-family="'Noto Serif KR',serif" font-weight="700">四</text><text x="50" y="78" text-anchor="middle" font-size="27" fill="#FAF7F0" font-family="'Noto Serif KR',serif" font-weight="700">柱</text></svg>
+    <b>재물운 심층 리포트</b><span class="tb-sub">김서연 님 · 2026.12</span>
+  </div>
+  <div class="tb-right">
+    <a class="tbtn theme-link" href="사주유료-연애운-샘플.html">연애운</a><a class="tbtn theme-link cur" href="사주유료-재물운-샘플.html">재물운</a><a class="tbtn theme-link" href="사주유료-재회운-샘플.html">재회운</a>
+    <a class="tbtn theme-link" href="사주3테마-무료체험.html">무료로 보기</a>
+    <button class="tbtn primary" type="button" onclick="window.print()">PDF 저장 / 인쇄</button>
+  </div>
+</div>
+
+<section class="sheet cover">
+  <div class="cover-top">
+    <div class="brandline">
+      SAJU LAB · PREMIUM REPORT
+      <b>재물운 심층 리포트</b>
+    </div>
+    <svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><rect x="3" y="3" width="94" height="94" rx="12" fill="#92400E"/><rect x="9.5" y="9.5" width="81" height="81" rx="7" fill="none" stroke="#FAF7F0" stroke-width="2.4" opacity=".55"/><text x="50" y="45" text-anchor="middle" font-size="27" fill="#FAF7F0" font-family="'Noto Serif KR',serif" font-weight="700">財</text><text x="50" y="79" text-anchor="middle" font-size="27" fill="#FAF7F0" font-family="'Noto Serif KR',serif" font-weight="700">富</text></svg>
+  </div>
+
+  <h1><span class="nm">김서연</span> 님의<br>재물운 심층 리포트</h1>
+  <p class="sub">버는 힘보다 남기는 힘. 돈의 그릇을 해부합니다.</p>
+
+  <dl class="cover-meta">
+    <div><dt>생년월일</dt><dd>1994년 5월 14일 (양력)</dd></div>
+    <div><dt>태어난 시간</dt><dd>오전 10시 30분</dd></div>
+    <div><dt>성별</dt><dd>여성</dd></div>
+    <div><dt>기준</dt><dd>절기 만세력 · 동경 135도 표준시</dd></div>
+  </dl>
+
+  <div class="ozu">
+    <span class="oc">甲<span class="c-to">戌</span></span>
+    <span class="oc">己<span class="c-hwa">巳</span></span>
+    <span class="oc">庚<span class="c-su">子</span></span>
+    <span class="oc">辛<span class="c-hwa">巳</span></span>
+    <span class="ol">年柱 · 月柱 · 日柱 · 時柱</span>
+  </div>
+
+  <blockquote class="quote-box">
+    <p>“무쇠는 많이 두드린다고 그릇이 되지 않는다. 어디에 부을지가 먼저다.”</p>
+    <cite>— 이 사주의 일간 庚金과 편재 甲木이 말하는 것</cite>
+  </blockquote>
+
+  <div class="summary">
+    <h4>세 문장 요약</h4>
+    <ol>
+      <li>재성은 <b>甲 하나</b>, 겁재는 <b>辛 하나</b>. 버는 문과 나가는 문의 크기가 거의 같습니다. 이 사주의 재물은 ‘벌기’가 아니라 <b>‘남기기’</b>의 싸움입니다.</li>
+      <li>흙(土) 28%가 재능을 덮고 있습니다. 생각이 끝나기 전에 시장이 지나가고, 준비가 끝나기 전에 사람이 떠납니다. <b>실행이 곧 재물</b>입니다.</li>
+      <li><b>43세부터 甲子 대운</b>. 편재와 용신 水가 함께 오는 10년이 이 사주 재물의 정점입니다. 그 전에 무엇을 쌓아 두는지가 그 10년의 크기를 정합니다.</li>
+
+    </ol>
+  </div>
+
+  <div class="cover-foot">
+    <div>2026년 12월 발행 · 총 10페이지<br>사주LAB 프리미엄 리포트 · No. SY-WEALTH-0514</div>
+    <div class="stamp">사주LAB 印</div>
+  </div>
+  <div class="pg">— 01 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">00</div>
+    <div><h2>이 리포트에 담은 것</h2><div class="ch-en">Contents</div></div>
+  </div>
+  <div class="rule"></div>
+  <ul class="toc">
+    <li><span class="n">01</span><span class="t">총평 — 좋은 그릇, 나쁜 물붓기</span><span class="d"></span><span class="s">03</span></li>
+    <li><span class="n">02</span><span class="t">원국에서 읽는 재성 — 돈의 통로</span><span class="d"></span><span class="s">04</span></li>
+    <li><span class="n">03</span><span class="t">들어오는 구조 vs 새는 구멍</span><span class="d"></span><span class="s">05</span></li>
+    <li><span class="n">04</span><span class="t">맞는 직업·부업·수익화 스타일</span><span class="d"></span><span class="s">06</span></li>
+    <li><span class="n">05</span><span class="t">투자·금전 3대 금지 패턴</span><span class="d"></span><span class="s">07</span></li>
+    <li><span class="n">06</span><span class="t">대운별 재물 피크 타임라인</span><span class="d"></span><span class="s">08</span></li>
+    <li><span class="n">07</span><span class="t">2026~2027 월별 재물운 24개월</span><span class="d"></span><span class="s">09</span></li>
+    <li><span class="n">08</span><span class="t">재물 개운법과 실행 체크리스트</span><span class="d"></span><span class="s">10</span></li>
+  </ul>
+
+  <div class="note" style="margin-top:22px">
+    <span class="mk">讀</span>
+    <span>이 리포트에서 <b>재성</b>은 돈을 뜻하는 기운, <b>겁재</b>는 돈이 새는 자리, <b>대운</b>은 10년 단위의 큰 흐름입니다. 세 단어만 알면 끝까지 읽힙니다.</span>
+  </div>
+  <div class="note">
+    <span class="mk">※</span>
+    <span>본 리포트는 <b>양력 1994년 5월 14일 오전 10시 30분(한국 표준시)</b> 기준입니다. 투자 권유가 아니며, 모든 판단은 본인 몫입니다.</span>
+  </div>
+
+  <div class="pg">— 02 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">01</div>
+    <div><h2>총평 — 좋은 그릇, 나쁜 물붓기</h2><div class="ch-en">Overview</div></div>
+  </div>
+  <div class="rule"></div>
+
+  <p class="lead">
+    이 사주를 돈의 언어로 바꾸면 이렇게 됩니다. <strong>좋은 그릇인데, 물을 담아 두는 법을 배우지 못한 사람.</strong>
+  </p>
+  <p>일간 <span class='han'>庚</span>금이 년간 <span class='han'>甲</span>목을 극합니다. 금극목 — 내가 재를 다루는 구조입니다. 甲은 <b>편재</b>, 즉 ‘한 건으로 크게 들어오는 돈’입니다. 월급을 차곡차곡 모으는 정재는 이 사주에 없습니다. 그래서 당신은 안정적인 수입만으로는 만족하지 못하고, 뭔가 한 번 크게 벌어 보고 싶은 마음이 늘 있습니다.</p>
+  <p>그 돈이 들어오는 통로는 일지 <span class='han'>子</span>수 <b>상관</b>입니다. 상관은 재능·말·기술이고, 상관은 재성을 생합니다(상관생재). 정리하면 이렇습니다 — <strong>당신의 재능이 돈을 만든다.</strong> 남이 시킨 일을 잘하는 것으로는 크게 벌지 못하지만, 내 이름으로 말하고 만들면 돈이 붙습니다.</p>
+  <p>문제는 나가는 쪽입니다. 시간의 <span class='han'>辛</span>금 <b>겁재</b>가 돈을 나눠 갖는 자리에 앉아 있고, 토(土)가 28%로 두터워 <b>준비만 하다 끝나는</b> 구조입니다. 벌이는 재능이 있고, 새는 습관이 있고, 미루는 버릇이 있습니다. 셋 중 하나만 고쳐도 통장이 달라집니다.</p>
+
+  <div class="note">
+    <span class="mk">一</span>
+    <span><b>한 줄 정리</b> — 이 사주의 재물은 <b>‘얼마나 버느냐’가 아니라 ‘얼마나 남기느냐’</b>로 결정됩니다. 그런데 지금까지는 남기는 규칙을 한 번도 정해 본 적이 없을 것입니다.</span>
+  </div>
+
+  <div class="pg">— 03 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">02</div>
+    <div><h2>원국에서 읽는 재성 — 돈의 통로</h2><div class="ch-en">Wealth Star</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>이 사주의 재물 구조를 한 장으로 보면 이렇습니다. 여덟 글자 중 돈과 직접 닿아 있는 자리는 <b>세 곳</b>뿐입니다.</p>
+
+  <div class="wonguk-wrap">
+    <table class="wonguk">
+      <thead>
+        <tr>
+          <th style="width:70px"></th>
+          <th>시주<small>時柱</small></th>
+          <th>일주<small>日柱</small></th>
+          <th>월주<small>月柱</small></th>
+          <th>년주<small>年柱</small></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>천간</th>
+          <td><span class="hz c-geum">辛</span><span class="hj">신 · 금</span></td>
+          <td class="day"><span class="hz c-geum">庚</span><span class="hj">경 · 금</span></td>
+          <td><span class="hz c-to">己</span><span class="hj">기 · 토</span></td>
+          <td><span class="hz c-mok">甲</span><span class="hj">갑 · 목</span></td>
+        </tr>
+        <tr>
+          <th>지지</th>
+          <td><span class="hz c-hwa">巳</span><span class="hj">사 · 화</span></td>
+          <td class="day"><span class="hz c-su">子</span><span class="hj">자 · 수</span></td>
+          <td><span class="hz c-hwa">巳</span><span class="hj">사 · 화</span></td>
+          <td><span class="hz c-to">戌</span><span class="hj">술 · 토</span></td>
+        </tr>
+        <tr>
+          <th>십성</th>
+          <td><span class="ss">겁재</span><br><span class="ss">편관</span></td>
+          <td class="day"><span class="ss">일간</span><br><span class="ss">상관</span></td>
+          <td><span class="ss">정인</span><br><span class="ss">편관</span></td>
+          <td><span class="ss">편재</span><br><span class="ss">편인</span></td>
+        </tr>
+        <tr>
+          <th>지장간</th>
+          <td><span class="tiny">丙 戊 庚</span></td>
+          <td class="day"><span class="tiny">癸</span></td>
+          <td><span class="tiny">丙 戊 庚</span></td>
+          <td><span class="tiny">戊 辛 丁</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <dl class="rows">
+    <div class="row">
+      <dt>년간 甲 · 편재</dt>
+      <dd>큰돈·유동·사업의 자리입니다. 어릴 때부터 ‘돈이 오가는 것’을 몸으로 배운 사람. 물건을 사고파는 감각, 사람 사이의 거래 감각이 일찍 열렸습니다. 다만 이 재성은 <b>혼자 있지 못합니다</b> — 아래에 戌 편인이 받치고 있어, 돈이 들어와도 생각으로 붙잡습니다.</dd>
+    </div>
+    <div class="row">
+      <dt>일지 子 · 상관</dt>
+      <dd>돈이 만들어지는 <b>통로</b>입니다. 재능·말·콘텐츠. 상관생재 — 이 사주가 돈을 버는 방식은 ‘내가 만든 것을 내 이름으로 내놓는 일’입니다. 이 자리가 살아 있으면 편재가 움직입니다.</dd>
+    </div>
+    <div class="row">
+      <dt>시간 辛 · 겁재</dt>
+      <dd>돈이 새는 자리입니다. 겁재는 ‘나눠 갖는 힘’ — 동업, 보증, 가족, 사람. 이 자리가 나쁜 게 아니라, <b>나눠 줄 사람을 고르지 않으면</b> 재물이 여기서 멈춥니다.</dd>
+    </div>
+    <div class="row">
+      <dt>월지 巳 · 편관 ×2</dt>
+      <dd>돈을 버는 과정의 온도입니다. 편관은 압박. 이 사주는 <b>편안한 자리에서 큰돈을 만든 적이 없고</b>, 조여질 때 성과가 나옵니다. 대신 그 압박이 몸으로 갑니다.</dd>
+    </div>
+  </dl>
+
+  <div class="subttl">오행으로 보는 재물의 온도<small>FIVE ELEMENTS</small></div>
+
+  <div class="chart-grid">
+    <svg class="donut" viewBox="0 0 200 200" role="img" aria-label="오행 분포 도넛 차트">
+      <circle cx="100" cy="100" r="70" fill="none" stroke="#EFE8D8" stroke-width="26"/>
+      <g transform="rotate(-90 100 100)" fill="none" stroke-linecap="butt">
+        <circle cx="100" cy="100" r="70" stroke="#2E6B4F" stroke-width="26" stroke-dasharray="57.18 439.82" stroke-dashoffset="-0.00"/>
+        <circle cx="100" cy="100" r="70" stroke="#A93226" stroke-width="26" stroke-dasharray="70.37 439.82" stroke-dashoffset="-57.18"/>
+        <circle cx="100" cy="100" r="70" stroke="#A2641F" stroke-width="26" stroke-dasharray="123.15 439.82" stroke-dashoffset="-127.55"/>
+        <circle cx="100" cy="100" r="70" stroke="#6F6A52" stroke-width="26" stroke-dasharray="136.35 439.82" stroke-dashoffset="-250.70"/>
+        <circle cx="100" cy="100" r="70" stroke="#1F3A5F" stroke-width="26" stroke-dasharray="57.18 439.82" stroke-dashoffset="-387.04"/>
+      </g>
+      <circle cx="100" cy="100" r="44" fill="#FFFDF8"/>
+      <text x="100" y="94" text-anchor="middle" font-size="12" fill="#8C8474" font-family="Pretendard,sans-serif" letter-spacing="2">금 金</text>
+      <text x="100" y="116" text-anchor="middle" font-size="19" fill="#1E1B18" font-family="'Noto Serif KR',serif" font-weight="700">31%</text>
+    </svg>
+    <ul class="legend">
+      <li><span class="sw" style="background:#2E6B4F"></span><span class="nm">목 木</span><span class="track"><i style="width:13%;background:#2E6B4F"></i></span><span class="pc">13%</span></li>
+      <li><span class="sw" style="background:#A93226"></span><span class="nm">화 火</span><span class="track"><i style="width:16%;background:#A93226"></i></span><span class="pc">16%</span></li>
+      <li><span class="sw" style="background:#A2641F"></span><span class="nm">토 土</span><span class="track"><i style="width:28%;background:#A2641F"></i></span><span class="pc">28%</span></li>
+      <li><span class="sw" style="background:#6F6A52"></span><span class="nm">금 金</span><span class="track"><i style="width:31%;background:#6F6A52"></i></span><span class="pc">31%</span></li>
+      <li><span class="sw" style="background:#1F3A5F"></span><span class="nm">수 水</span><span class="track"><i style="width:13%;background:#1F3A5F"></i></span><span class="pc">13%</span></li>
+    </ul>
+  </div>
+  <p>재성인 <b>목(木)이 13%</b>로 가장 적습니다. 재성이 없다는 뜻이 아니라, <b>재성이 얇다</b>는 뜻입니다. 얇은 재성은 ‘자주 조금씩’이 아니라 <b>한 번에 제대로</b> 다뤄야 합니다. 잔돈을 아끼는 습관보다, 큰 건에 집중하는 판단이 이 사주에 맞습니다.</p>
+  <p>반대로 <b>토(土) 28%</b>는 인성입니다. 인성 과다는 ‘준비’와 ‘생각’이 많다는 뜻이고, 재물에서는 <b>기회비용</b>으로 나타납니다. 시작하지 않은 시간이 돈으로 환산되지 않을 뿐, 실제로는 가장 크게 새고 있습니다.</p>
+
+  <div class="pg">— 04 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">03</div>
+    <div><h2>들어오는 구조 vs 새는 구멍</h2><div class="ch-en">In & Out</div></div>
+  </div>
+  <div class="rule"></div>
+
+  <div class="vs">
+    <div>
+      <h5>들어오는 문 3개</h5>
+      <p><b>① 상관생재</b> — 재능·콘텐츠·말. 내가 만든 것이 돈이 되는 통로.</p>
+      <p><b>② 편재 투출</b> — 한 건으로 크게 들어오는 돈. 계약·중개·프로젝트.</p>
+      <p><b>③ 편관 성과</b> — 압박이 만드는 성과급. 마감과 평가가 있을 때 나온다.</p>
+    </div>
+    <div>
+      <h5>나가는 문 3개</h5>
+      <p><b>① 겁재</b> — 사람·동업·보증. 정(情)으로 나가는 돈.</p>
+      <p><b>② 인성 과다</b> — 미루는 비용. 준비하다 사라지는 기회.</p>
+      <p><b>③ 편관</b> — 몸값. 혹사해서 번 돈이 회복 비용으로 나간다.</p>
+    </div>
+  </div>
+  <p>들어오는 문과 나가는 문의 크기가 비슷합니다. 그래서 이 사주는 <b>수입이 늘어도 통장이 늘지 않는</b> 경험을 반복합니다. 원인은 세 가지 장면으로 구체화됩니다.</p>
+
+  <ul class="pts warn">
+    <li><b>“이번엔 다르다”는 확신에 보증을 선다 — 겁재</b>
+      이 사주의 겁재는 시간(時)에 있습니다. 후반기, 가까운 사람, 나보다 어린 사람에게서 옵니다. 정(情)이 앞서 서류를 안 쓰고, 그 서류가 없어서 돈을 잃습니다. <b>보증은 거절이 아니라 ‘서류’로 답하세요.</b></li>
+    <li><b>시작 전에 장비부터 산다 — 인성 과다</b>
+      강의를 열기 전에 카메라를 사고, 글을 쓰기 전에 노트북을 바꿉니다. 준비는 재능이지만, 이 사주에서는 <b>준비가 실행을 대신합니다</b>. 장비는 첫 수익 뒤에 사는 규칙 하나면 됩니다.</li>
+    <li><b>압박이 끝나면 보상처럼 쓴다 — 편관</b>
+      마감이 끝난 밤에 큰 지출이 나갑니다. 배달, 여행, 쇼핑. 이건 낭비가 아니라 <b>회복 비용</b>인데, 문제는 예산 밖에서 나온다는 것. 회복 예산을 미리 통장에 넣어 두면 새지 않습니다.</li>
+  </ul>
+
+  <div class="subttl">통장 3분할 — 이 사주에 맞춘 유일한 규칙<small>THE RULE</small></div>
+  <p>입금이 들어오는 순간 <b>세 통장으로 자동이체</b>하세요. ① 지키는 돈 30% (손대지 않는 계좌, 앱 삭제) ② 쓰는 돈 50% (생활+회복 예산 포함) ③ 굴리는 돈 20% (사업·투자·재료). 이 사주는 의지가 아니라 <b>구조</b>로 막아야 합니다. 겁재와 인성이 동시에 있는 사람은 결심으로 돈을 지킨 적이 없습니다.</p>
+
+  <div class="pg">— 05 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">04</div>
+    <div><h2>맞는 직업·부업·수익화 스타일</h2><div class="ch-en">Career</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>庚金 + 편재 + 상관의 조합은 <b>‘장사하는 재능’</b>입니다. 다만 庚金은 조직에서도 성과를 냅니다. 문제는 조직이 그 성과를 값으로 인정하지 않을 때입니다. 이 사주는 평가와 보상이 어긋나면 <b>3년을 넘기지 못하고</b> 나옵니다.</p>
+
+  <table class="yongsin">
+    <thead>
+      <tr><th style="width:96px">구분</th><th>맞는 것</th><th>피할 것</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>직업</td>
+        <td>기획·영업·중개·컨설팅·1인 콘텐츠. <b>내 이름으로 말하는 일</b>.</td>
+        <td>성과가 개인에게 귀속되지 않는 대형 조직의 말단.</td>
+      </tr>
+      <tr>
+        <td>부업</td>
+        <td>수수료형 — 제휴, 중개, 정보, 강의. <b>재고를 쥐지 않는 것</b>.</td>
+        <td>사입·재고·창고가 필요한 판매. 초기 자본이 묶이는 구조.</td>
+      </tr>
+      <tr>
+        <td>수익화</td>
+        <td>한 달에 한 번 ‘큰 건’을 만드는 스프린트형. 집중해서 몰아치기.</td>
+        <td>매일 조금씩 쌓는 방식. 이 사주는 꾸준함에서 먼저 지칩니다.</td>
+      </tr>
+      <tr>
+        <td>동업</td>
+        <td>지분 없이 <b>역할과 수수료</b>로 참여.</td>
+        <td>지분 동업, 공동 명의, 보증. 겁재가 가장 크게 새는 자리.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="subttl">이 사주가 실제로 돈이 되는 세 가지<small>THREE ROUTES</small></div>
+  <ul class="pts">
+    <li><b>콘텐츠 기획 — 만들고 파는 일</b>
+      상관(재능)이 재성(돈)을 생하는 구조의 정면입니다. 글·영상·강의처럼 <b>한 번 만들면 여러 번 팔리는 것</b>이 이 사주에 가장 잘 맞습니다.</li>
+    <li><b>중개 — 사람과 사람 사이</b>
+      편재는 유동하는 돈을 다룹니다. 물건을 직접 사지 않고 연결해서 수수료를 받는 일. 영업·제휴·큐레이션이 여기에 해당합니다.</li>
+    <li><b>압박이 있는 프로젝트 — 마감이 있는 일</b>
+      편관이 두 개라, 스스로에게 마감을 만들면 성과가 나옵니다. 혼자 하는 일은 늘어지고, <b>외부 마감</b>이 있는 일은 빨라집니다.</li>
+  </ul>
+  <p>피해야 할 것은 하나로 정리됩니다 — <b>재고를 쥐고 기다리는 일</b>. 토가 두터워 ‘좋아질 때까지’ 들고 있게 되고, 그 사이 돈이 묶입니다. 이 사주의 재물은 <b>흐르게 해야</b> 커집니다.</p>
+
+  <div class="pg">— 06 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">05</div>
+    <div><h2>투자·금전 3대 금지 패턴</h2><div class="ch-en">Never Do</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>이 사주에서 돈을 잃는 방식은 세 가지로 반복됩니다. 세 가지 모두 <b>‘확신’에서 시작해서 ‘관계’에서 끝납니다.</b></p>
+
+  <ul class="pts warn">
+    <li><b>빌려서 투자하기</b>
+      겁재 + 편관의 조합입니다. 레버리지는 이 사주에서 ‘돈’이 아니라 <b>관계</b>로 새는 형태로 나타납니다 — 지인에게 빌리고, 약속을 미루고, 그 과정에서 신뢰가 사라집니다. 신용은 재물보다 비싼 자산입니다.<br><span style="color:#6E6555">대안 — 투자 금액은 ‘없어도 되는 돈’으로만. 총자산의 20%를 넘기지 않기.</span></li>
+    <li><b>사람 따라 묶인 돈</b>
+      동업 지분, 지인 투자, 보증. 庚金은 의리를 지키는 대신 서류를 안 씁니다. 이 사주에서 가장 큰 손실은 시장이 아니라 <b>사람</b>에게서 옵니다. 좋은 사람도 계약서를 씁니다.<br><span style="color:#6E6555">대안 — 돈이 오가는 모든 관계에 한 장의 종이. 구두 약속은 관계를 위한 배려가 아닙니다.</span></li>
+    <li><b>확신의 몰빵</b>
+      신강한 庚金은 한 번 확신하면 뒤돌아보지 않습니다. 그런데 이 사주의 확신은 대개 <b>이미 늦은 확신</b>입니다. 토가 많아 판단이 늦고, 늦은 판단을 한 번에 몰아넣습니다.<br><span style="color:#6E6555">대안 — 결정 전 24시간. 그 사이 한 사람에게 말하고, 반대 의견을 한 번 듣기.</span></li>
+  </ul>
+  <p>반대로, 이 사주가 돈을 지키는 방법은 세 가지입니다. <b>자동이체 3개</b>(지키는 돈·회복 예산·굴리는 돈), <b>투자 상한 20%</b>, <b>결정 24시간 규칙</b>. 이 셋은 의지가 아니라 장치입니다. 의지로 지킨 돈은 이 사주에 없습니다.</p>
+
+  <div class="note">
+    <span class="mk">三</span>
+    <span><b>기억할 것</b> — 이 사주는 ‘크게 잃는’ 사주가 아니라 <b>‘조금씩 오래 새는’ 사주</b>입니다. 한 번의 큰 사고보다 매달 반복되는 작은 새는 곳을 막는 것이 훨씬 큰 차이를 만듭니다.</span>
+  </div>
+
+  <div class="pg">— 07 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">06</div>
+    <div><h2>대운별 재물 피크 타임라인</h2><div class="ch-en">Daewoon</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>여성 양년(甲戌)생이라 대운은 <b>역행</b>합니다. 월주 己巳에서 뒤로 가며, 대운수는 약 3세입니다. 지금은 <b>33세 乙丑 대운</b> — 정재와 정인이 함께 오는 ‘모으는 10년’입니다.</p>
+
+  <div class="tl">
+    <div class="tl-row">
+      <div class="ti"><div class="age">3세</div><div class="dot"></div><div class="gz">戊辰</div><div class="ss">편인</div><div class="desc">배움, 늦은 출발</div></div>
+      <div class="ti"><div class="age">13세</div><div class="dot"></div><div class="gz">丁卯</div><div class="ss">정관</div><div class="desc">규율, 안정</div></div>
+      <div class="ti"><div class="age">23세</div><div class="dot"></div><div class="gz">丙寅</div><div class="ss">편관</div><div class="desc">압박과 큰돈</div></div>
+      <div class="ti now"><div class="age">33세</div><div class="dot"></div><div class="gz">乙丑</div><div class="ss">정재</div><div class="desc">모으는 10년 · 지금</div></div>
+      <div class="ti"><div class="age">43세</div><div class="dot"></div><div class="gz">甲子</div><div class="ss">편재</div><div class="desc">정점 · 용신 水</div></div>
+      <div class="ti"><div class="age">53세</div><div class="dot"></div><div class="gz">癸亥</div><div class="ss">상관</div><div class="desc">재능 수확</div></div>
+      <div class="ti"><div class="age">63세</div><div class="dot"></div><div class="gz">壬戌</div><div class="ss">식신</div><div class="desc">여유, 노후</div></div>
+      <div class="ti"><div class="age">73세</div><div class="dot"></div><div class="gz">辛酉</div><div class="ss">겁재</div><div class="desc">나눔, 상속</div></div>
+    </div>
+  </div>
+  <p><b>23세 丙寅 대운</b>은 편관과 편재가 함께 온 10년이었습니다. 압박 속에서 큰돈을 만져 봤고, 동시에 몸을 혹사했습니다. 지금의 <b>33세 乙丑</b>은 정재 — 꾸준한 수입과 저축의 시기입니다. 화려하지 않지만, 이 10년에 만든 구조가 43세의 크기를 결정합니다.</p>
+  <p><b>43세 甲子 대운</b>이 이 사주의 정점입니다. 甲은 당신의 편재이고, 子는 당신의 용신이자 상관입니다. <b>돈의 통로와 돈 자체가 동시에 들어오는</b> 유일한 구간입니다. 그때를 위해 지금 준비할 것은 돈이 아니라 <b>자산</b>입니다.</p>
+
+  <div class="subttl">43세에 열리려면, 지금 쌓아야 하는 것<small>PREPARE NOW</small></div>
+  <ul class="chk">
+    <li>2026~2029년 사이 부채 정리 (특히 사람에게 진 마음의 부채 포함해 문서화)</li>
+    <li>내 이름으로 된 콘텐츠 자산 100개 (글·영상·강의 중 하나)</li>
+    <li>수수료가 들어오는 구조 1개 — 일하지 않아도 들어오는 작은 파이프</li>
+    <li>신뢰할 수 있는 전문가 3명 (세무·법무·투자)을 돈을 주고 만나기</li>
+    <li>43세까지 투자 원금의 기준선 만들기 — 금액이 아니라 ‘규칙’을</li>
+  </ul>
+
+  <div class="pg">— 08 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">07</div>
+    <div><h2>2026~2027 월별 재물운 24개월</h2><div class="ch-en">Monthly</div></div>
+  </div>
+  <div class="rule"></div>
+  <p>아래는 <b>2026년 1월부터 2027년 12월까지 24개월</b>의 재물 점수입니다. 점수는 ‘돈이 들어오고 남는 힘’을 100점으로 환산한 것이고, 십성은 그 달의 성질입니다. <b>75점 이상</b>은 계약·투자·확장, <b>60점 이하</b>는 정리·점검의 달로 보시면 됩니다.</p>
+
+  <div class="year-label">2026년 <span>丙午 · 편관의 해 — 벌되 새는 해</span></div>
+<table class="mtab"><thead><tr><th>월</th><th>간지</th><th>십성</th><th>재물 점수</th><th>한 줄</th></tr></thead><tbody>
+<tr class="cool"><td class="mo">2026.01</td><td class="gj">己丑</td><td class="sg">정인</td><td class="sc"><b>60</b><span class="bar"><i style="width:60%"></i></span></td><td class="tx">정리와 준비. 새 지출보다 고정비 점검.</td></tr>
+<tr class="cool"><td class="mo">2026.02</td><td class="gj">庚寅</td><td class="sg">비견</td><td class="sc"><b>55</b><span class="bar"><i style="width:55%"></i></span></td><td class="tx">경쟁·비교. 동업 제안은 거절이 답.</td></tr>
+<tr class="cool"><td class="mo">2026.03</td><td class="gj">辛卯</td><td class="sg">겁재</td><td class="sc"><b>58</b><span class="bar"><i style="width:58%"></i></span></td><td class="tx">새는 달. 지인 돈 문제가 표면화.</td></tr>
+<tr><td class="mo">2026.04</td><td class="gj">壬辰</td><td class="sg">식신</td><td class="sc"><b>68</b><span class="bar"><i style="width:68%"></i></span></td><td class="tx">아이디어가 돈이 된다. 첫 수익 실험.</td></tr>
+<tr><td class="mo">2026.05</td><td class="gj">癸巳</td><td class="sg">상관</td><td class="sc"><b>64</b><span class="bar"><i style="width:64%"></i></span></td><td class="tx">재능은 최고, 지출도 최고. 충동구매 주의.</td></tr>
+<tr class="hot"><td class="mo">2026.06</td><td class="gj">甲午</td><td class="sg">편재</td><td class="sc"><b>78</b><span class="bar"><i style="width:78%"></i></span></td><td class="tx">큰 건이 들어온다. 계약서를 꼭 쓰세요.</td></tr>
+<tr><td class="mo">2026.07</td><td class="gj">乙未</td><td class="sg">정재</td><td class="sc"><b>72</b><span class="bar"><i style="width:72%"></i></span></td><td class="tx">안정 수입. 저축률을 올리기 좋은 달.</td></tr>
+<tr><td class="mo">2026.08</td><td class="gj">丙申</td><td class="sg">편관</td><td class="sc"><b>66</b><span class="bar"><i style="width:66%"></i></span></td><td class="tx">압박이 돈이 된다. 몸값은 나중에 청구.</td></tr>
+<tr><td class="mo">2026.09</td><td class="gj">丁酉</td><td class="sg">정관</td><td class="sc"><b>70</b><span class="bar"><i style="width:70%"></i></span></td><td class="tx">공식 계약·직장 관련 이득. 문서가 돈.</td></tr>
+<tr class="cool"><td class="mo">2026.10</td><td class="gj">戊戌</td><td class="sg">편인</td><td class="sc"><b>58</b><span class="bar"><i style="width:58%"></i></span></td><td class="tx">준비만 하는 달. 장비 구매는 미루세요.</td></tr>
+<tr><td class="mo">2026.11</td><td class="gj">己亥</td><td class="sg">정인</td><td class="sc"><b>62</b><span class="bar"><i style="width:62%"></i></span></td><td class="tx">귀인의 조력. 대출·서류 정리.</td></tr>
+<tr class="hot"><td class="mo">2026.12</td><td class="gj">庚子</td><td class="sg">비견</td><td class="sc"><b>74</b><span class="bar"><i style="width:74%"></i></span></td><td class="tx">용신 水 회복. 연말 정산과 내년 설계.</td></tr>
+</tbody></table>
+  <div class="year-label">2027년 <span>丁未 · 정관의 해 — 계약과 안정</span></div>
+<table class="mtab"><thead><tr><th>월</th><th>간지</th><th>십성</th><th>재물 점수</th><th>한 줄</th></tr></thead><tbody>
+<tr><td class="mo">2027.01</td><td class="gj">辛丑</td><td class="sg">겁재</td><td class="sc"><b>66</b><span class="bar"><i style="width:66%"></i></span></td><td class="tx">나눔의 달. 보증 요청이 오면 서류부터.</td></tr>
+<tr><td class="mo">2027.02</td><td class="gj">壬寅</td><td class="sg">식신</td><td class="sc"><b>72</b><span class="bar"><i style="width:72%"></i></span></td><td class="tx">콘텐츠가 팔린다. 만들던 것을 세상에.</td></tr>
+<tr class="cool"><td class="mo">2027.03</td><td class="gj">癸卯</td><td class="sg">상관</td><td class="sc"><b>60</b><span class="bar"><i style="width:60%"></i></span></td><td class="tx">말이 돈이 되고 말이 사람을 잃는다.</td></tr>
+<tr class="hot"><td class="mo">2027.04</td><td class="gj">甲辰</td><td class="sg">편재</td><td class="sc"><b>76</b><span class="bar"><i style="width:76%"></i></span></td><td class="tx">편재 투출. 큰 건·중개·계약의 달.</td></tr>
+<tr class="hot"><td class="mo">2027.05</td><td class="gj">乙巳</td><td class="sg">정재</td><td class="sc"><b>78</b><span class="bar"><i style="width:78%"></i></span></td><td class="tx">정재+편관. 꾸준한 수입이 최고점.</td></tr>
+<tr><td class="mo">2027.06</td><td class="gj">丙午</td><td class="sg">편관</td><td class="sc"><b>68</b><span class="bar"><i style="width:68%"></i></span></td><td class="tx">압박 최고. 번 만큼 회복 비용도 크다.</td></tr>
+<tr class="hot"><td class="mo">2027.07</td><td class="gj">丁未</td><td class="sg">정관</td><td class="sc"><b>74</b><span class="bar"><i style="width:74%"></i></span></td><td class="tx">직장·자격·공식 수입. 안정적 상승.</td></tr>
+<tr><td class="mo">2027.08</td><td class="gj">戊申</td><td class="sg">편인</td><td class="sc"><b>62</b><span class="bar"><i style="width:62%"></i></span></td><td class="tx">현실 점검. 세금·서류를 정리하세요.</td></tr>
+<tr><td class="mo">2027.09</td><td class="gj">己酉</td><td class="sg">정인</td><td class="sc"><b>70</b><span class="bar"><i style="width:70%"></i></span></td><td class="tx">문서·자격이 돈이 된다. 공부가 수익.</td></tr>
+<tr class="cool"><td class="mo">2027.10</td><td class="gj">庚戌</td><td class="sg">비견</td><td class="sc"><b>56</b><span class="bar"><i style="width:56%"></i></span></td><td class="tx">가족·집 문제로 지출. 큰 결정은 피하기.</td></tr>
+<tr><td class="mo">2027.11</td><td class="gj">辛亥</td><td class="sg">겁재</td><td class="sc"><b>64</b><span class="bar"><i style="width:64%"></i></span></td><td class="tx">새는 달. 카드값과 구독 점검.</td></tr>
+<tr class="hot"><td class="mo">2027.12</td><td class="gj">壬子</td><td class="sg">식신</td><td class="sc"><b>72</b><span class="bar"><i style="width:72%"></i></span></td><td class="tx">용신 회복. 내년 판을 설계하는 달.</td></tr>
+</tbody></table>
+  <div class="note">
+    <span class="mk">四</span>
+    <span><b>2026년 6월(甲午)</b>과 <b>2027년 4~5월(甲辰·乙巳)</b>이 이 24개월의 재물 정점입니다. 반대로 <b>2026년 3월·10월</b>은 새는 달이니 큰 지출을 미루세요.</span>
+  </div>
+
+  <div class="pg">— 09 —</div>
+</section>
+
+<section class="sheet">
+  <div class="ch-head">
+    <div class="ch-num">08</div>
+    <div><h2>재물 개운법과 실행 체크리스트</h2><div class="ch-en">Remedies</div></div>
+  </div>
+  <div class="rule"></div>
+
+  <div class="lucky">
+    <div><div class="k">COLOR</div><div class="v">흰색 · 은색<small>검정도 길하다</small></div></div>
+    <div><div class="k">DIRECTION</div><div class="v">북 · 서<small>금고·책상 방향</small></div></div>
+    <div><div class="k">NUMBER</div><div class="v">1 · 6<small>계좌·비밀번호</small></div></div>
+    <div><div class="k">TIME</div><div class="v">밤 9시 이후<small>정리와 결산</small></div></div>
+  </div>
+  <p>용신은 <b>水</b>, 희신은 <b>金</b>, 기신은 <b>土</b>입니다. 재물 개운법의 방향은 <b>‘돈이 고이는 환경’</b>을 만드는 것입니다. 물이 흐르면 돈이 흐르고, 물이 고이면 돈이 남습니다. 구체적으로는 ① 집 안에서 물이 보이는 자리(어항·화분·물병)를 두고 ② 책상은 북쪽을 등지고 ③ 현금과 카드를 분리해 ‘보이지 않는 돈’을 만들고 ④ 밤에 하루 지출을 한 줄 적는 것. 마지막 항목이 가장 효과가 큽니다.</p>
+
+  <div class="subttl">재물 개운 실행 6가지<small>CHECKLIST</small></div>
+  <ul class="chk">
+    <li>월급·수입일에 30 / 50 / 20 자동이체 3개를 건다</li>
+    <li>지키는 통장의 앱을 삭제한다 (보이지 않아야 지켜진다)</li>
+    <li>돈이 오가는 모든 관계에 한 장의 종이를 쓴다</li>
+    <li>1만 원 이상 지출 전 24시간, 10만 원 이상 전 하루</li>
+    <li>매달 1일, 지난달 ‘새는 곳’ 한 곳만 골라 막는다</li>
+    <li>43세 甲子 대운을 위해 콘텐츠 자산을 매달 3개씩 쌓는다</li>
+  </ul>
+
+  <div class="rule thin" style="margin-top:24px"></div>
+  <div class="closing">
+    <svg class="seal2" viewBox="0 0 100 100" aria-hidden="true"><rect x="3" y="3" width="94" height="94" rx="12" fill="none" stroke="#92400E" stroke-width="3"/><rect x="10" y="10" width="80" height="80" rx="7" fill="none" stroke="#92400E" stroke-width="1.4" opacity=".6"/><text x="50" y="45" text-anchor="middle" font-size="25" fill="#92400E" font-family="'Noto Serif KR',serif" font-weight="700" opacity=".9">開</text><text x="50" y="78" text-anchor="middle" font-size="25" fill="#92400E" font-family="'Noto Serif KR',serif" font-weight="700" opacity=".9">運</text></svg>
+    <p class="to">TO. 김서연 님</p>
+    <p>사주는 정해진 답이 아니라, 타고난 결을 읽는 지도입니다.<br>같은 여덟 글자도 어떤 선택을 하느냐에 따라 전혀 다른 길이 됩니다.</p>
+    <p>이 리포트에서 하나만 가져가신다면 —<br><strong>“버는 힘은 이미 있다. 남기는 구조만 없다.”</strong></p>
+    <div class="sign">사주LAB · 2026년 12월</div>
+    <div class="disc">
+      <b>안내</b> · 본 리포트는 입력된 생년월일시(양력 1994년 5월 14일 10시 30분, 한국 표준시)를 절기 기준 만세력으로 계산하여 작성되었습니다. 절입일·절입시 경계에 태어난 경우 하루 또는 한 시간의 차이가 발생할 수 있습니다.<br>
+      사주 해석은 전통 명리학의 상징 체계를 현대적으로 풀어낸 것으로, <b>투자 권유·금융 자문이 아닙니다.</b> 투자 판단과 그 결과는 본인 몫이며, 중요한 결정은 전문가와 상의하세요.<br>
+      © 2026 SAJU LAB. 본 리포트는 구매자 본인 열람용이며 무단 배포·재판매할 수 없습니다.
+    </div>
+  </div>
+
+  <div class="pg">— 10 —</div>
+</section>
+
+</body>
+</html>
