@@ -585,7 +585,7 @@
         <div class="price" id="ctaPrice">연애운 단품 · <b>3,300원</b> <s>9,900원</s></div>
         <h4 id="ctaHead">내 연애운 풀 리포트 받기<br><span style="white-space:nowrap">3,300원</span></h4>
         <button type="button" class="btn btn-gold" id="unlockBtn">내 연애운 풀 리포트 받기</button>
-        <div class="fine">버튼을 누르면 래피드 결제 페이지로 이동합니다 · 결제 전에 유료 샘플을 먼저 보실 수 있어요</div>
+        <div class="fine" id="ctaFine">버튼을 누르면 래피드 결제 페이지로 이동합니다 · 결제 전에 유료 샘플을 먼저 보실 수 있어요</div>
         <button type="button" id="detailBtn" class="cta-more">리포트 구성 · 유료 샘플 먼저 보기</button>
         <div class="pkg">
           <span class="pk-t">🎍 2027 정미년 신년사주 전체 풀 리포트 · <b>9,900원</b></span>
@@ -684,7 +684,7 @@
       <button class="btn btn-ghost" type="button" data-close style="font-size:13px;padding:11px">다음에 할게요</button>
     </div>
     <div class="linkhint" id="linkHint"></div>
-    <div class="secure">🔒 래피드(통신판매 중개) 결제 페이지에서 결제합니다 · 접수 후 24시간 이내 개별 발송</div>
+    <div class="secure" id="modalSecure">🔒 래피드(통신판매 중개) 결제 페이지에서 결제합니다 · 접수 후 24시간 이내 개별 발송</div>
   </div>
 </div>
 
@@ -1296,6 +1296,14 @@
     $('ctaPrice').innerHTML = T.name + ' 단품 · <b>' + T.price + '원</b> <s>' + T.was + '원</s>';
     $('ctaHead').innerHTML = T.cta + '<br><span style="white-space:nowrap">' + T.price + '원</span>';
     $('unlockBtn').textContent = T.cta;
+    var linked = !!applyUrl();
+    $('ctaFine').textContent = linked
+      ? '버튼을 누르면 래피드 결제 페이지로 이동합니다 · 결제 전에 유료 샘플을 먼저 보실 수 있어요'
+      : '지금은 사전 신청만 받습니다 · 결제는 리포트 오픈 때 안내드려요';
+    $('applyBtn').textContent = linked ? '래피드에서 결제하기' : '사전 알림 신청하기';
+    $('modalSecure').textContent = linked
+      ? '🔒 래피드(통신판매 중개) 결제 페이지에서 결제합니다 · 접수 후 24시간 이내 개별 발송'
+      : '🔒 지금은 결제를 받지 않습니다 · 신청만 받고 오픈 때 안내드려요';
 
     $('modalTitle').innerHTML = T.name + ' 풀 리포트 <span class="pr">' + T.price + '원</span>';
     $('modalLede').textContent = T.lede;
