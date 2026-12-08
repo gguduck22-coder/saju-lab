@@ -1296,7 +1296,7 @@
     $('ctaPrice').innerHTML = T.name + ' 단품 · <b>' + T.price + '원</b> <s>' + T.was + '원</s>';
     $('ctaHead').innerHTML = T.cta + '<br><span style="white-space:nowrap">' + T.price + '원</span>';
     $('unlockBtn').textContent = T.cta;
-    var linked = !!applyUrl();
+    var linked = !!(LINKS.apply[state.theme] || '').trim();
     $('ctaFine').textContent = linked
       ? '버튼을 누르면 래피드 결제 페이지로 이동합니다 · 결제 전에 유료 샘플을 먼저 보실 수 있어요'
       : '지금은 사전 신청만 받습니다 · 결제는 리포트 오픈 때 안내드려요';
