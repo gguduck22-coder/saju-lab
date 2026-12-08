@@ -10,7 +10,7 @@
 <!-- ===== 공유 미리보기 (쓰레드·인스타 프로필 링크용) ===== -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="연애운·재물운·재회운, 내 사주에 뭐라고 쓰여 있을까">
-<meta property="og:description" content="생년월일시만 넣으면 3초. 4기둥·일간·오행까지 무료로, 테마별 심층 리포트는 9,900원.">
+<meta property="og:description" content="생년월일시만 넣으면 3초. 4기둥·일간·오행까지 무료로, 테마별 심층 리포트는 3,300원, 2027 정미년 신년사주 전체 풀 리포트는 9,900원.">
 <!-- <meta property="og:image" content="https://내도메인/og-사주3테마.png"> -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -331,6 +331,11 @@
   .cta-box .price s{color:var(--muted-2);margin-left:5px;font-weight:600}
   .cta-box h4{font-family:var(--serif);font-size:17px;margin:0 0 13px;font-weight:800;line-height:1.5}
   .cta-box .fine{font-size:11px;color:#9BA4B8;margin-top:10px}
+  .pkg{margin-top:12px;padding:11px 12px;border-radius:13px;text-align:center;
+    background:rgba(var(--acc-rgb),.10);border:1px dashed rgba(var(--acc-rgb),.42)}
+  .pkg .pk-t{display:block;font-size:12px;font-weight:800;color:var(--ivory);letter-spacing:-.01em}
+  .pkg .pk-t b{color:var(--acc-l)}
+  .pkg .pk-s{display:block;font-size:11px;color:#C9CFDC;margin-top:4px;line-height:1.55}
 
   /* theme switch under result */
   .switch-row{margin:18px 0 4px;padding:15px 16px;border-radius:16px;background:rgba(255,255,255,.035);border:1px solid var(--line-soft)}
@@ -575,10 +580,14 @@
       </div>
       <div class="locked" id="lockList"></div>
       <div class="cta-box">
-        <div class="price" id="ctaPrice">연애운 단품 · <b>9,900원</b> <s>19,900원</s></div>
-        <h4 id="ctaHead">내 연애운 풀 리포트 받기<br><span style="white-space:nowrap">9,900원</span></h4>
+        <div class="price" id="ctaPrice">연애운 단품 · <b>3,300원</b> <s>9,900원</s></div>
+        <h4 id="ctaHead">내 연애운 풀 리포트 받기<br><span style="white-space:nowrap">3,300원</span></h4>
         <button type="button" class="btn btn-gold" id="unlockBtn">내 연애운 풀 리포트 받기</button>
         <div class="fine">지금은 사전 신청만 받습니다 · 결제는 리포트 오픈 때 안내드려요</div>
+        <div class="pkg">
+          <span class="pk-t">🎍 2027 정미년 신년사주 전체 풀 리포트 · <b>9,900원</b></span>
+          <span class="pk-s">연애운·재물운·재회운 3테마 + 2027 정미년 신년운세 통합<br>12월 연말 시즌 한정 · 지금은 단품 신청만 받고, 전체 패키지는 오픈 준비 중입니다</span>
+        </div>
       </div>
     </div>
 
@@ -617,7 +626,7 @@
       </details>
       <details>
         <summary>세 테마를 다 사야 하나요?</summary>
-        <p>아니요. 하나만 골라도 충분합니다. 지금 가장 답답한 것 하나만 9,900원에 보시고, 필요하면 나중에 다른 테마를 추가하시면 됩니다. 세 테마 세트는 24,900원입니다.</p>
+        <p>아니요. 하나만 골라도 충분합니다. 지금 가장 답답한 것 하나만 3,300원에 보시고, 필요하면 나중에 다른 테마를 추가하시면 됩니다. 세 테마를 한 번에 보시려면 <b>2027 정미년 신년사주 전체 풀 리포트</b>(9,900원)가 있습니다 — 연애·재물·재회 리포트에 2027 정미년 신년운세까지 담아 12월 말 오픈합니다.</p>
       </details>
       <details>
         <summary>태어난 시간을 모르면 어떻게 되나요?</summary>
@@ -659,9 +668,13 @@
   <div class="modal-card">
     <button class="modal-close" type="button" data-close aria-label="닫기">✕</button>
     <div class="modal-grip"></div>
-    <h3 id="modalTitle">연애운 풀 리포트 <span class="pr">9,900원</span></h3>
+    <h3 id="modalTitle">연애운 풀 리포트 <span class="pr">3,300원</span></h3>
     <p class="mlede" id="modalLede">같은 생년월일시로, 무료보다 훨씬 깊게. 10페이지 PDF + 모바일 리포트.</p>
     <ul class="mlist" id="modalList"></ul>
+    <div class="pkg">
+      <span class="pk-t">🎍 2027 정미년 신년사주 전체 풀 리포트 · <b>9,900원</b></span>
+      <span class="pk-s">세 테마(연애·재물·재회) 리포트 + 2027 정미년 신년운세를 한 번에. 지금은 단품만 신청받고, 전체 패키지는 12월 말 오픈 예정입니다.</span>
+    </div>
     <div class="btns">
       <button class="btn btn-acc" type="button" id="applyBtn">사전 알림 신청하기</button>
       <a class="btn btn-ghost" id="sampleBtn" href="사주유료-연애운-샘플.html">유료 샘플 먼저 보기 (10페이지)</a>
@@ -682,7 +695,7 @@
   var LINKS = {
     // 테마별 '사전 알림/리포트 신청' 주소 (오픈카톡방 · 구글폼 · 리틀리 폼)
     apply: {
-      love:    "",   // 예: "https://open.kakao.com/o/xxxxxxx"
+      love:    "https://www.latpeed.com/products/98-wY",   // 예: "https://open.kakao.com/o/xxxxxxx"
       wealth:  "",
       reunion: ""
     },
@@ -697,7 +710,7 @@
       key:'love', emoji:'💘', name:'연애운', word:'연애운',
       note:'<b>연애운</b> — 타고난 연애 기질, 끌리는 이성 유형, 피해야 할 인연까지. 2026~2027 골든타임 포함.',
       hero4:'연애운 맛보기',
-      price:'9,900', was:'19,900',
+      price:'3,300', was:'9,900',
       file:'사주유료-연애운-샘플.html',
       cta:'내 연애운 풀 리포트 받기',
       lede:'같은 생년월일시로, 연애만 10페이지. 원국 근거 · 상대 유형 · 24개월 골든타임.',
@@ -723,7 +736,7 @@
       key:'wealth', emoji:'💰', name:'재물운', word:'재물운',
       note:'<b>재물운</b> — 돈이 들어오는 구조와 새는 구멍, 맞는 부업, 2026~2027 월별 재물운까지.',
       hero4:'재물운 맛보기',
-      price:'9,900', was:'19,900',
+      price:'3,300', was:'9,900',
       file:'사주유료-재물운-샘플.html',
       cta:'내 재물운 풀 리포트 받기',
       lede:'같은 생년월일시로, 돈만 10페이지. 재성 구조 · 부업 적성 · 24개월 재물 캘린더.',
@@ -749,7 +762,7 @@
       key:'reunion', emoji:'🌙', name:'재회운', word:'재회운',
       note:'<b>재회운</b> — 이별이 반복되는 원국 구조, 상대의 속마음, 연락 가능성과 타이밍까지.',
       hero4:'재회운 맛보기',
-      price:'9,900', was:'19,900',
+      price:'3,300', was:'9,900',
       file:'사주유료-재회운-샘플.html',
       cta:'내 재회운 풀 리포트 받기',
       lede:'같은 생년월일시로, 재회만 10페이지. 이별 구조 · 상대 속마음 · 연락 타이밍과 문자 예시.',
