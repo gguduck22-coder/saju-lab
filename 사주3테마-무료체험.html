@@ -78,6 +78,9 @@
   }
   .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
   @media (max-width:420px){ .wrap{padding:0 16px} }
+  /* 브랜드명이 길어져 좁은 화면에서도 상단 한 줄 유지 */
+  @media (max-width:410px){ .brand small{display:none} }
+  @media (max-width:340px){ .chip{display:none} }
 
   /* top */
   .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 8px}
